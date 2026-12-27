@@ -59,6 +59,7 @@ nav:
       - machine-learning-essentials/01-foundations/03-sampling-and-uncertainty.md
     - Preparing data:
       - machine-learning-essentials/02-preparing-data/index.md
+      - machine-learning-essentials/02-preparing-data/01-cleaning-and-preprocessing.md
       - machine-learning-essentials/02-preparing-data/02-data-leakage.md
     - Evaluating models:
       - machine-learning-essentials/04-evaluating-models/index.md
