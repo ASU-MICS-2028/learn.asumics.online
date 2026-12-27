@@ -79,3 +79,10 @@ nav:
       - machine-learning-essentials/05-unsupervised-learning/index.md
       - machine-learning-essentials/05-unsupervised-learning/01-clustering-and-k-means.md
       - machine-learning-essentials/05-unsupervised-learning/02-principal-component-analysis.md
+    - Neural networks:
+      - machine-learning-essentials/06-neural-networks/index.md
+      - machine-learning-essentials/06-neural-networks/01-perceptron-to-mlp.md
+      - machine-learning-essentials/06-neural-networks/02-backpropagation.md
+      - machine-learning-essentials/06-neural-networks/03-convolutional-neural-networks.md
+      - machine-learning-essentials/06-neural-networks/04-training-cnns.md
+      - machine-learning-essentials/06-neural-networks/05-cnn-architectures.md
