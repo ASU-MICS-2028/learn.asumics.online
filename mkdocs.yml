@@ -54,7 +54,9 @@ nav:
     - machine-learning-essentials/index.md
     - Foundations:
       - machine-learning-essentials/01-foundations/index.md
+      - machine-learning-essentials/01-foundations/01-what-is-machine-learning.md
       - machine-learning-essentials/01-foundations/02-counting-with-poisson-and-negative-binomial.md
+      - machine-learning-essentials/01-foundations/03-sampling-and-uncertainty.md
     - Preparing data:
       - machine-learning-essentials/02-preparing-data/index.md
       - machine-learning-essentials/02-preparing-data/02-data-leakage.md
