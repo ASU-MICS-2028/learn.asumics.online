@@ -125,3 +125,14 @@ def test_index_pages_get_text_rules_only(tmp_path):
     assert check_file(idx, docs) == []
     idx.write_text("# Machine learning\n\nFrom ICS 553.\n")
     assert len(check_file(idx, docs)) == 1
+
+
+def test_template_passes_when_filled(tmp_path):
+    import re
+    tpl = (Path(__file__).resolve().parent.parent / "templates" / "lesson.md").read_text(encoding="utf-8")
+    fill = {"course": "machine-learning-essentials", "order": "1", "topic": "x", "video_type": "presenter"}
+    text = re.sub(r"\{\{\s*(\w+)\s*\}\}", lambda m: fill.get(m.group(1), "Sample text"), tpl)
+    p = tmp_path / "docs" / "machine-learning-essentials" / "01-x" / "01-y.md"
+    p.parent.mkdir(parents=True)
+    p.write_text(text, encoding="utf-8")
+    assert check_file(p, tmp_path / "docs") == []
