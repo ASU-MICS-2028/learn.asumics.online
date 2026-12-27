@@ -61,6 +61,15 @@ nav:
       - machine-learning-essentials/02-preparing-data/index.md
       - machine-learning-essentials/02-preparing-data/01-cleaning-and-preprocessing.md
       - machine-learning-essentials/02-preparing-data/02-data-leakage.md
+    - Supervised learning:
+      - machine-learning-essentials/03-supervised-learning/index.md
+      - machine-learning-essentials/03-supervised-learning/01-linear-regression.md
+      - machine-learning-essentials/03-supervised-learning/02-gradient-descent.md
+      - machine-learning-essentials/03-supervised-learning/03-logistic-regression.md
+      - machine-learning-essentials/03-supervised-learning/04-decision-trees.md
+      - machine-learning-essentials/03-supervised-learning/05-random-forests-and-boosting.md
+      - machine-learning-essentials/03-supervised-learning/06-svm-knn-and-naive-bayes.md
+      - machine-learning-essentials/03-supervised-learning/07-bias-variance-and-regularisation.md
     - Evaluating models:
       - machine-learning-essentials/04-evaluating-models/index.md
       - machine-learning-essentials/04-evaluating-models/02-precision-recall-and-imbalance.md
