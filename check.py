@@ -1,0 +1,111 @@
+"""Lesson rules for docs/. Prints `path: message` per problem; exit 1 if any.
+
+  python3 check.py [docs_dir]
+
+Lessons are docs/<course>/<NN-topic>/<NN-lesson>.md (not index.md). They need front matter and the
+required sections in order. Every .md page gets the text rules: no phone numbers, emails, course codes,
+em dashes, or names from the gitignored forbidden.local.txt next to docs/.
+"""
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+SECTIONS = ["What you'll learn", "Before you start", "In the course", "Revision", "Further reading"]
+VIDEO_TYPES = {"presenter", "animation", "mixed"}
+SLUG = re.compile(r"^\d\d-[a-z0-9-]+$")
+YOUTUBE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+PHONE = re.compile(r"\+?\d[\d\s().-]{7,}\d")
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")  # same as the homepage build.py
+URL = re.compile(r"https?://\S+|\b[\w-]+(\.[\w-]+)+/\S*")
+CODE = re.compile(r"(?i)\bics\s?\d{3}\b")
+
+
+def split_front(text):
+    if text.startswith("---\n"):
+        end = text.find("\n---\n", 4)
+        if end != -1:
+            return text[4:end], text[end + 5:]
+    return None, text
+
+
+def text_rules(text, names):
+    errs = []
+    for n, line in enumerate(text.splitlines(), 1):
+        urls = [m.span() for m in URL.finditer(line)]
+        in_url = lambda m: any(a <= m.start() and m.end() <= b for a, b in urls)
+        for m in PHONE.finditer(line):
+            if len(re.sub(r"\D", "", m.group())) >= 9 and not in_url(m):
+                errs.append(f"line {n}: looks like a phone number: {m.group()!r}")
+        for m in EMAIL.finditer(line):
+            if not line[:m.start()].rstrip().endswith(("/", "=")):  # github.com/@user is fine
+                errs.append(f"line {n}: looks like an email address: {m.group()!r}")
+        for m in CODE.finditer(line):
+            errs.append(f"line {n}: course code {m.group()!r}; use the course name")
+        if "—" in line:
+            errs.append(f"line {n}: em dash; use a comma, colon, brackets or a full stop")
+        low = line.lower()
+        errs += [f"line {n}: name from forbidden.local.txt" for name in names if name in low]
+    return errs
+
+
+def lesson_rules(path, docs, front, body):
+    errs = []
+    rel = path.relative_to(docs).parts
+    for slug in (rel[1], path.stem):
+        if not SLUG.match(slug):
+            errs.append(f"slug {slug!r} must look like 01-plain-ascii-words")
+    try:
+        fm = yaml.safe_load(front) if front is not None else None
+    except yaml.YAMLError as e:
+        return errs + [f"front matter is not valid YAML: {e}"]
+    if not isinstance(fm, dict):
+        return errs + ["missing front matter"]
+    if not isinstance(fm.get("title"), str) or not fm["title"].strip():
+        errs.append("front matter: title must be a non-empty string")
+    if fm.get("course") != rel[0]:
+        errs.append(f"front matter: course must be {rel[0]!r} (the folder it's in)")
+    prefix = path.stem[:2]
+    if not (isinstance(fm.get("order"), int) and prefix.isdigit() and fm["order"] == int(prefix)):
+        errs.append(f"front matter: order must be {int(prefix) if prefix.isdigit() else 'the NN'} (the file's NN prefix)")
+    video = fm.get("video") if isinstance(fm.get("video"), dict) else {}
+    if video.get("type") not in VIDEO_TYPES:
+        errs.append(f"front matter: video.type must be one of {sorted(VIDEO_TYPES)}")
+    yt = video.get("youtube")
+    if yt is not None and not (isinstance(yt, str) and YOUTUBE.match(yt)):
+        errs.append("front matter: video.youtube must be null or an 11-character YouTube id")
+    src = fm.get("sources")
+    if not (isinstance(src, list) and src and all(isinstance(s, str) for s in src)):
+        errs.append("front matter: sources must be a non-empty list of paths")
+    heads = re.findall(r"^## (.+?)\s*$", body, re.M)
+    missing = [s for s in SECTIONS if s not in heads]
+    errs += [f"missing section: ## {s}" for s in missing]
+    found = [h for h in heads if h in SECTIONS]
+    if not missing and found != SECTIONS:
+        errs.append("required sections are out of order: " + ", ".join(SECTIONS))
+    elif not missing and heads.index("Before you start") + 1 >= heads.index("In the course"):
+        errs.append("the lesson needs its own ## sections between Before you start and In the course")
+    return errs
+
+
+def check_file(path: Path, docs: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8")
+    names_file = docs.parent / "forbidden.local.txt"
+    names = [n.strip().lower() for n in names_file.read_text().splitlines() if n.strip()] if names_file.exists() else []
+    errs = text_rules(text, names)
+    rel = path.relative_to(docs).parts
+    if len(rel) == 3 and path.name != "index.md":
+        errs += lesson_rules(path, docs, *split_front(text))
+    return errs
+
+
+def main(docs="docs"):
+    docs = Path(docs)
+    problems = [f"{p}: {e}" for p in sorted(docs.rglob("*.md")) for e in check_file(p, docs)]
+    print("\n".join(problems)) if problems else None
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(*sys.argv[1:]))

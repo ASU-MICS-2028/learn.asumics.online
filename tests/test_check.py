@@ -1,0 +1,127 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from check import check_file  # noqa: E402
+
+FRONT = """---
+title: {title}
+course: {course}
+topic: supervised-learning
+order: {order}
+video: {{type: {vtype}, youtube: null}}
+sources: {sources}
+---
+"""
+BODY = """
+# A lesson
+
+## What you'll learn
+
+Something.
+
+## Before you start
+
+Nothing.
+
+## The idea
+
+{text}
+
+## In the course
+
+Groups did things.
+
+## Revision
+
+Points.
+
+## Further reading
+
+Links.
+"""
+
+
+def lesson(tmp_path, text="Plain text.", course="machine-learning-essentials", folder="machine-learning-essentials",
+           topic="01-supervised", name="01-intro.md", title="Intro", order=1, vtype="presenter",
+           sources="[notes/Lecture 1.md]", body=None):
+    docs = tmp_path / "docs"
+    p = docs / folder / topic / name
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(FRONT.format(title=title, course=course, order=order, vtype=vtype, sources=sources)
+                 + (body if body is not None else BODY.format(text=text)), encoding="utf-8")
+    return p, docs
+
+
+def test_good_lesson_passes(tmp_path):
+    assert check_file(*lesson(tmp_path)) == []
+
+
+def test_missing_section(tmp_path):
+    body = BODY.format(text="x").replace("## Revision\n", "")
+    errs = check_file(*lesson(tmp_path, body=body))
+    assert len(errs) == 1 and "Revision" in errs[0]
+
+
+def test_sections_out_of_order(tmp_path):
+    body = BODY.format(text="x").replace("## What you'll learn", "## TMP").replace(
+        "## Before you start", "## What you'll learn").replace("## TMP", "## Before you start")
+    errs = check_file(*lesson(tmp_path, body=body))
+    assert len(errs) == 1 and "order" in errs[0]
+
+
+def test_bad_front_matter(tmp_path):
+    errs = check_file(*lesson(tmp_path, order=2, vtype="vlog", sources="[]"))
+    assert len(errs) == 3, errs
+
+
+def test_course_mismatch(tmp_path):
+    errs = check_file(*lesson(tmp_path, course="cloud-computing"))
+    assert len(errs) == 1 and "course" in errs[0]
+
+
+def test_phone_numbers(tmp_path):
+    for bad in ["Call +233 24 123 4567 now.", "Call 024 123 4567 now."]:
+        assert len(check_file(*lesson(tmp_path, text=bad))) == 1, bad
+    for ok in ["It has 1,000,000,000 parameters.", "On 2026-12-27 we met.", "See https://x.org/a/123456789012 here."]:
+        assert check_file(*lesson(tmp_path, text=ok)) == [], ok
+
+
+def test_emails(tmp_path):
+    assert len(check_file(*lesson(tmp_path, text="Write to someone@example.com today."))) == 1
+    assert check_file(*lesson(tmp_path, text="See https://medium.com/@someone/post here.")) == []
+
+
+def test_course_codes(tmp_path):
+    for bad in ["In ICS 553 we", "In ICS553 we", "in ics553 we"]:
+        assert len(check_file(*lesson(tmp_path, text=bad))) == 1, bad
+    for ok in ["The MICS 2028 class.", "See github.com/ASU-MICS-2028/mle-group-2-capstone for it."]:
+        assert check_file(*lesson(tmp_path, text=ok)) == [], ok
+
+
+def test_em_dash(tmp_path):
+    assert len(check_file(*lesson(tmp_path, text="This — that."))) == 1
+
+
+def test_unicode_title_ascii_slug(tmp_path):
+    assert check_file(*lesson(tmp_path, title="Twɛn's queue")) == []
+    errs = check_file(*lesson(tmp_path, topic="01-twɛn"))
+    assert len(errs) == 1 and "slug" in errs[0]
+
+
+def test_forbidden_local(tmp_path):
+    p, docs = lesson(tmp_path, text="And jane doe said so.")
+    assert check_file(p, docs) == []
+    (tmp_path / "forbidden.local.txt").write_text("Jane Doe\n")
+    errs = check_file(p, docs)
+    assert len(errs) == 1
+
+
+def test_index_pages_get_text_rules_only(tmp_path):
+    docs = tmp_path / "docs"
+    idx = docs / "machine-learning-essentials" / "index.md"
+    idx.parent.mkdir(parents=True)
+    idx.write_text("# Machine learning\n\nNo front matter needed.\n")
+    assert check_file(idx, docs) == []
+    idx.write_text("# Machine learning\n\nFrom ICS 553.\n")
+    assert len(check_file(idx, docs)) == 1
