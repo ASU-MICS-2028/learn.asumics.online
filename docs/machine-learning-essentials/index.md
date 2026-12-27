@@ -16,5 +16,5 @@ The first lessons are up. The rest follow topic by topic.
 4. [Evaluating models](04-evaluating-models/index.md): cross-validation, precision and recall, fairness
 5. [Unsupervised learning](05-unsupervised-learning/index.md): clustering and PCA
 6. [Neural networks](06-neural-networks/index.md): from the perceptron to CNNs
-7. Beyond CNNs: recurrent networks, transformers and reinforcement learning
+7. [Beyond CNNs](07-beyond-cnns/index.md): recurrent networks, transformers and reinforcement learning
 8. Further topics: autoencoders and machine learning at the edge
