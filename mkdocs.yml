@@ -75,3 +75,7 @@ nav:
       - machine-learning-essentials/04-evaluating-models/01-cross-validation.md
       - machine-learning-essentials/04-evaluating-models/02-precision-recall-and-imbalance.md
       - machine-learning-essentials/04-evaluating-models/03-fairness-and-responsible-ml.md
+    - Unsupervised learning:
+      - machine-learning-essentials/05-unsupervised-learning/index.md
+      - machine-learning-essentials/05-unsupervised-learning/01-clustering-and-k-means.md
+      - machine-learning-essentials/05-unsupervised-learning/02-principal-component-analysis.md
