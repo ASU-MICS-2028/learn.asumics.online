@@ -13,6 +13,7 @@ from pathlib import Path
 import yaml
 
 SECTIONS = ["What you'll learn", "Before you start", "In the course", "Revision", "Further reading"]
+POINTER_SECTIONS = ["What it is", "In the course", "Further reading"]
 VIDEO_TYPES = {"presenter", "animation", "mixed"}
 SLUG = re.compile(r"^\d\d-[a-z0-9-]+$")
 YOUTUBE = re.compile(r"^[A-Za-z0-9_-]{11}$")
@@ -90,6 +91,8 @@ def lesson_rules(path, docs, front, body):
     if not (isinstance(src, list) and src and all(isinstance(s, str) for s in src)):
         errs.append("front matter: sources must be a non-empty list of paths")
     heads = re.findall(r"^## (.+?)\s*$", body, re.M)
+    if fm.get("kind") == "pointer":  # short page for a topic the course only listed
+        return errs + [f"missing section: ## {s}" for s in POINTER_SECTIONS if s not in heads]
     missing = [s for s in SECTIONS if s not in heads]
     errs += [f"missing section: ## {s}" for s in missing]
     found = [h for h in heads if h in SECTIONS]
