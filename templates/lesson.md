@@ -33,7 +33,7 @@ Comments like this one don't appear on the site. Delete them when you're done.
 ## {{first_section}}
 
 <!--
-The lesson itself, in as many ## sections as it needs. Plain words, one worked example,
+The lesson itself, in as many ## sections as it needs. Follow WRITING.md: plain words, one worked example,
 a Mermaid diagram or $$ maths where it helps. About 10 to 15 minutes to read.
 -->
 {{lesson}}
