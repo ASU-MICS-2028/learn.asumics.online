@@ -6,7 +6,7 @@ Free written lessons (and, later, videos) from the courses on the Ashesi MSc in 
 
 ```sh
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt pytest
-.venv/bin/mkdocs serve        # http://127.0.0.1:8000
+.venv/bin/zensical serve      # http://localhost:8000
 .venv/bin/python check.py     # lesson rules
 .venv/bin/pytest -q
 ```

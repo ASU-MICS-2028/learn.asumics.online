@@ -7,6 +7,7 @@ copyright: Lesson text CC BY 4.0, code MIT. Made by the ASU MICS class of 2028.
 
 theme:
   name: material
+  variant: classic
   language: en
   features:
     - navigation.indexes
@@ -46,11 +47,6 @@ extra_javascript:
   - javascripts/katex.js
   - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js
   - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js
-
-validation:
-  nav:
-    omitted_files: warn
-    not_found: warn
 
 nav:
   - Home: index.md

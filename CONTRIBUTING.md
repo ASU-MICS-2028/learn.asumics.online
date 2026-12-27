@@ -9,9 +9,9 @@ Thanks for helping. Fixes to typos and mistakes are as welcome as new lessons.
 3. Run the checks:
    ```sh
    .venv/bin/python check.py
-   .venv/bin/mkdocs serve
+   .venv/bin/zensical serve
    ```
-   `check.py` prints nothing when the page is fine. Open http://127.0.0.1:8000 to read it.
+   `check.py` prints nothing when the page is fine. Open http://localhost:8000 to read it.
 4. Open a pull request. A lesson goes live when its pull request is merged.
 
 ## The rules

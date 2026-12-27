@@ -4,7 +4,7 @@
 
 Lessons are docs/<course>/<NN-topic>/<NN-lesson>.md (not index.md). They need front matter and the
 required sections in order. Every .md page gets the text rules: no phone numbers, emails, course codes,
-em dashes, or names from the gitignored forbidden.local.txt next to docs/.
+em dashes, or names from the gitignored forbidden.local.txt next to docs/. Every page must be in mkdocs.yml nav.
 """
 import re
 import sys
@@ -100,9 +100,37 @@ def check_file(path: Path, docs: Path) -> list[str]:
     return errs
 
 
+class _Loader(yaml.SafeLoader):
+    pass
+
+
+_Loader.add_multi_constructor("tag:yaml.org,2002:python/", lambda loader, suffix, node: None)
+
+
+def nav_paths(item):
+    if isinstance(item, str):
+        yield item
+    elif isinstance(item, dict):
+        for v in item.values():
+            yield from nav_paths(v)
+    elif isinstance(item, list):
+        for v in item:
+            yield from nav_paths(v)
+
+
+def nav_problems(cfg: Path, docs: Path) -> list[str]:
+    """Every page must be in nav (Zensical doesn't check), and nav must not point at missing pages."""
+    listed = {p for p in nav_paths(yaml.load(cfg.read_text(encoding="utf-8"), _Loader).get("nav", []))
+              if not p.startswith(("http://", "https://"))}
+    pages = {p.relative_to(docs).as_posix() for p in docs.rglob("*.md")}
+    return ([f"{docs / p}: not in nav in {cfg.name}" for p in sorted(pages - listed)]
+            + [f"{cfg.name}: nav lists {p}, which doesn't exist" for p in sorted(listed - pages)])
+
+
 def main(docs="docs"):
     docs = Path(docs)
     problems = [f"{p}: {e}" for p in sorted(docs.rglob("*.md")) for e in check_file(p, docs)]
+    problems += nav_problems(docs.parent / "mkdocs.yml", docs)
     print("\n".join(problems)) if problems else None
     return 1 if problems else 0
 

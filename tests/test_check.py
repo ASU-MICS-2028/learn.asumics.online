@@ -136,3 +136,18 @@ def test_template_passes_when_filled(tmp_path):
     p.parent.mkdir(parents=True)
     p.write_text(text, encoding="utf-8")
     assert check_file(p, tmp_path / "docs") == []
+
+
+def test_every_page_is_in_nav(tmp_path):
+    from check import nav_problems
+    docs = tmp_path / "docs"
+    (docs / "machine-learning-essentials" / "01-x").mkdir(parents=True)
+    for p in ["index.md", "machine-learning-essentials/index.md", "machine-learning-essentials/01-x/01-y.md"]:
+        (docs / p).write_text("# Page\n")
+    cfg = tmp_path / "mkdocs.yml"
+    cfg.write_text("site_name: x\nnav:\n  - Home: index.md\n  - ML:\n    - machine-learning-essentials/index.md\n")
+    errs = nav_problems(cfg, docs)
+    assert len(errs) == 1 and "01-y.md" in errs[0]
+    cfg.write_text(cfg.read_text() + "    - Y: machine-learning-essentials/01-x/01-y.md\n    - Gone: nope.md\n")
+    errs = nav_problems(cfg, docs)
+    assert len(errs) == 1 and "nope.md" in errs[0]

@@ -1,4 +1,4 @@
-mkdocs==1.6.1
-mkdocs-material==9.8.3
 pymdown-extensions==14.0.1
 PyYAML==6.0.5
+zensical==0.1.8
+zensical-ui==0.0.47
