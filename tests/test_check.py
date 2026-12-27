@@ -151,3 +151,9 @@ def test_every_page_is_in_nav(tmp_path):
     cfg.write_text(cfg.read_text() + "    - Y: machine-learning-essentials/01-x/01-y.md\n    - Gone: nope.md\n")
     errs = nav_problems(cfg, docs)
     assert len(errs) == 1 and "nope.md" in errs[0]
+
+
+def test_banned_words(tmp_path):
+    errs = check_file(*lesson(tmp_path, text="Moreover, we leverage a Robust model. It's worth noting this."))
+    assert len(errs) == 4 and all("WRITING.md" in e for e in errs)
+    assert check_file(*lesson(tmp_path, text="The loss landscape is bumpy; a robustness check helps.")) == []

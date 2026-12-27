@@ -4,7 +4,7 @@
 
 Lessons are docs/<course>/<NN-topic>/<NN-lesson>.md (not index.md). They need front matter and the
 required sections in order. Every .md page gets the text rules: no phone numbers, emails, course codes,
-em dashes, or names from the gitignored forbidden.local.txt next to docs/. Every page must be in mkdocs.yml nav.
+em dashes, words on WRITING.md's avoid list, or names from the gitignored forbidden.local.txt next to docs/. Every page must be in mkdocs.yml nav.
 """
 import re
 import sys
@@ -20,6 +20,14 @@ PHONE = re.compile(r"\+?\d[\d\s().-]{7,}\d")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")  # same as the homepage build.py
 URL = re.compile(r"https?://\S+|\b[\w-]+(\.[\w-]+)+/\S*")
 CODE = re.compile(r"(?i)\bics\s?\d{3}\b")
+BANNED = re.compile(r"(?i)\b(" + "|".join([  # see WRITING.md
+    "delve", "tapestry", "realm", "navigate", "leverage", "robust", "seamless(?:ly)?", "crucial", "pivotal",
+    "vital", "testament", "underscores?", "foster", "showcase", "embark", "journey", "unlock", "empower",
+    "elevate", "harness", "holistic", "nuanced", "multifaceted", "intricate", "ever-evolving", "game-changer",
+    "cutting-edge", "unequivocally", "decisively", "fundamentally", "furthermore", "moreover", "conversely",
+    "additionally", "notably", "ultimately", "meanwhile", "it[’']s worth noting", "it[’']s important to note",
+    "let[’']s dive in", "here[’']s the thing", "at the end of the day", "in conclusion", "in summary",
+    "serves as", "stands as", "a wide range of"]) + r")\b")
 
 
 def split_front(text):
@@ -45,6 +53,9 @@ def text_rules(text, names):
             errs.append(f"line {n}: course code {m.group()!r}; use the course name")
         if "—" in line:
             errs.append(f"line {n}: em dash; use a comma, colon, brackets or a full stop")
+        for m in BANNED.finditer(line):
+            if not in_url(m):
+                errs.append(f"line {n}: {m.group()!r} is on the avoid list in WRITING.md")
         low = line.lower()
         errs += [f"line {n}: name from forbidden.local.txt" for name in names if name in low]
     return errs

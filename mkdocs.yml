@@ -50,3 +50,14 @@ extra_javascript:
 
 nav:
   - Home: index.md
+  - Machine Learning Essentials:
+    - machine-learning-essentials/index.md
+    - Foundations:
+      - machine-learning-essentials/01-foundations/index.md
+      - machine-learning-essentials/01-foundations/02-counting-with-poisson-and-negative-binomial.md
+    - Preparing data:
+      - machine-learning-essentials/02-preparing-data/index.md
+      - machine-learning-essentials/02-preparing-data/02-data-leakage.md
+    - Evaluating models:
+      - machine-learning-essentials/04-evaluating-models/index.md
+      - machine-learning-essentials/04-evaluating-models/02-precision-recall-and-imbalance.md

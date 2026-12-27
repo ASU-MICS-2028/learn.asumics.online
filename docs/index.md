@@ -14,7 +14,7 @@ More about the class is on [asumics.online](https://asumics.online).
 
 Lessons go up one course at a time. Each course gets a link here once its first lessons are live.
 
-- Machine Learning Essentials
+- [Machine Learning Essentials](machine-learning-essentials/index.md)
 - Cloud Computing
 - Natural Language Processing
 - Software Engineering Essentials
