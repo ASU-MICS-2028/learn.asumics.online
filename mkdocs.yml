@@ -72,4 +72,6 @@ nav:
       - machine-learning-essentials/03-supervised-learning/07-bias-variance-and-regularisation.md
     - Evaluating models:
       - machine-learning-essentials/04-evaluating-models/index.md
+      - machine-learning-essentials/04-evaluating-models/01-cross-validation.md
       - machine-learning-essentials/04-evaluating-models/02-precision-recall-and-imbalance.md
+      - machine-learning-essentials/04-evaluating-models/03-fairness-and-responsible-ml.md

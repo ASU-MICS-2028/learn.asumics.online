@@ -198,7 +198,7 @@ Put the features on the same scale first (the `StandardScaler` line), or the pen
 
 ## Choosing how hard to push
 
-\(\lambda\) is a **hyperparameter**: a setting you choose before training, not a number the model learns. Never choose it on the test set, or the test set stops being a fair check. Try values spread out by factors of 10 (0.001, 0.01, 0.1 and so on) on a **validation set** held back from training, or with cross-validation. The lesson on cross-validation, in the evaluating models topic, shows how.
+\(\lambda\) is a **hyperparameter**: a setting you choose before training, not a number the model learns. Never choose it on the test set, or the test set stops being a fair check. Try values spread out by factors of 10 (0.001, 0.01, 0.1 and so on) on a **validation set** held back from training, or with cross-validation. The [cross-validation lesson](../04-evaluating-models/01-cross-validation.md) shows how.
 
 ## Other ways to fight overfitting
 
