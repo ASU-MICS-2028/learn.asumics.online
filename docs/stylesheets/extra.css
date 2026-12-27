@@ -1,0 +1,13 @@
+/* Same colours as asumics.online */
+:root {
+  --md-primary-fg-color: #8a1c2b;
+  --md-primary-fg-color--light: #a8323f;
+  --md-primary-fg-color--dark: #6b1421;
+  --md-accent-fg-color: #f2b705;
+}
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #140c0e;
+  --md-typeset-a-color: #e46a7b;
+  --md-accent-fg-color: #f2b705;
+}
+.katex-display { overflow-x: auto; overflow-y: hidden; }

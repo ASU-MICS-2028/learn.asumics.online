@@ -1,0 +1,7 @@
+.venv/
+site/
+__pycache__/
+.pytest_cache/
+.superpowers/
+forbidden.local.txt
+.DS_Store
