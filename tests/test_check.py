@@ -13,6 +13,7 @@ video: {{type: {vtype}, youtube: null}}
 sources: {sources}
 ---
 """
+QS = "\n".join(f"{n}. Q\n\n    ??? note \"Answer\"\n        A\n" for n in (1, 2, 3))
 BODY = """
 # A lesson
 
@@ -35,6 +36,7 @@ Groups did things.
 ## Revision
 
 Points.
+{qs}
 
 ## Further reading
 
@@ -49,7 +51,7 @@ def lesson(tmp_path, text="Plain text.", course="machine-learning-essentials", f
     p = docs / folder / topic / name
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(FRONT.format(title=title, course=course, order=order, vtype=vtype, sources=sources)
-                 + (body if body is not None else BODY.format(text=text)), encoding="utf-8")
+                 + (body if body is not None else BODY.format(text=text, qs=QS)), encoding="utf-8")
     return p, docs
 
 
@@ -58,13 +60,13 @@ def test_good_lesson_passes(tmp_path):
 
 
 def test_missing_section(tmp_path):
-    body = BODY.format(text="x").replace("## Revision\n", "")
+    body = BODY.format(text="x", qs=QS).replace("## Revision\n", "")
     errs = check_file(*lesson(tmp_path, body=body))
     assert len(errs) == 1 and "Revision" in errs[0]
 
 
 def test_sections_out_of_order(tmp_path):
-    body = BODY.format(text="x").replace("## What you'll learn", "## TMP").replace(
+    body = BODY.format(text="x", qs=QS).replace("## What you'll learn", "## TMP").replace(
         "## Before you start", "## What you'll learn").replace("## TMP", "## Before you start")
     errs = check_file(*lesson(tmp_path, body=body))
     assert len(errs) == 1 and "order" in errs[0]
@@ -157,3 +159,11 @@ def test_banned_words(tmp_path):
     errs = check_file(*lesson(tmp_path, text="Moreover, we leverage a Robust model. It's worth noting this."))
     assert len(errs) == 4 and all("WRITING.md" in e for e in errs)
     assert check_file(*lesson(tmp_path, text="The loss landscape is bumpy; a robustness check helps.")) == []
+
+
+
+def test_three_practice_questions(tmp_path):
+    path, docs = lesson(tmp_path)
+    text = path.read_text()
+    path.write_text(text.replace(QS, QS.rsplit("\n3.", 1)[0] + "\n"))
+    assert any("three practice questions" in e for e in check_file(path, docs))

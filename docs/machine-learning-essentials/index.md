@@ -12,7 +12,7 @@ The first lessons are up. The rest follow topic by topic.
 
 1. [Foundations](01-foundations/index.md): what machine learning is, distributions for counts, sampling and uncertainty
 2. [Preparing data](02-preparing-data/index.md): cleaning, preprocessing and data leakage
-3. Supervised learning: linear and logistic regression, gradient descent, trees, ensembles, SVMs, regularisation
+3. [Supervised learning](03-supervised-learning/index.md): linear and logistic regression, gradient descent, trees, ensembles, SVMs, regularisation
 4. [Evaluating models](04-evaluating-models/index.md): cross-validation, precision and recall, fairness
 5. Unsupervised learning: clustering and PCA
 6. Neural networks: from the perceptron to CNNs

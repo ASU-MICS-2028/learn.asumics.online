@@ -97,6 +97,9 @@ def lesson_rules(path, docs, front, body):
         errs.append("required sections are out of order: " + ", ".join(SECTIONS))
     elif not missing and heads.index("Before you start") + 1 >= heads.index("In the course"):
         errs.append("the lesson needs its own ## sections between Before you start and In the course")
+    answers = body.count('??? note "Answer"')
+    if answers != 3:
+        errs.append(f"Revision needs three practice questions with folded answers, found {answers}")
     return errs
 
 
