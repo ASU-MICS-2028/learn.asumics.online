@@ -3,7 +3,7 @@
   python3 check.py [docs_dir]
 
 Lessons are docs/<course>/<NN-topic>/<NN-lesson>.md (not index.md). They need front matter and the
-required sections in order. Every .md page gets the text rules: no phone numbers, emails, course codes,
+required sections in order (pages with kind: pointer need only What it is, In the course and Further reading). Every .md page gets the text rules: no phone numbers, emails, course codes,
 em dashes, words on WRITING.md's avoid list, or names from the gitignored forbidden.local.txt next to docs/. Every page must be in mkdocs.yml nav.
 """
 import re
@@ -92,7 +92,10 @@ def lesson_rules(path, docs, front, body):
         errs.append("front matter: sources must be a non-empty list of paths")
     heads = re.findall(r"^## (.+?)\s*$", body, re.M)
     if fm.get("kind") == "pointer":  # short page for a topic the course only listed
-        return errs + [f"missing section: ## {s}" for s in POINTER_SECTIONS if s not in heads]
+        errs += [f"missing section: ## {s}" for s in POINTER_SECTIONS if s not in heads]
+        if "Revision" in heads or '??? note "Answer"' in body:
+            errs.append("a pointer page can't have Revision or practice questions; drop kind: pointer for a full lesson")
+        return errs
     missing = [s for s in SECTIONS if s not in heads]
     errs += [f"missing section: ## {s}" for s in missing]
     found = [h for h in heads if h in SECTIONS]

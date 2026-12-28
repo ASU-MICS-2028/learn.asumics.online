@@ -205,3 +205,9 @@ def test_pointer_page_needs_further_reading(tmp_path):
     path, docs = lesson(tmp_path, body="")
     path.write_text(POINTER.replace("## Further reading", "## Links"))
     assert any("Further reading" in e for e in check_file(path, docs))
+
+
+def test_pointer_page_cannot_hide_a_full_lesson(tmp_path):
+    path, docs = lesson(tmp_path, body="")
+    path.write_text(POINTER.replace("## Further reading", "## Revision\n\n1. Q\n\n    ??? note \"Answer\"\n        A\n\n## Further reading"))
+    assert any("pointer" in e for e in check_file(path, docs))
