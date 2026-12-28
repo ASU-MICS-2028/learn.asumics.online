@@ -226,3 +226,11 @@ nav:
       - software-engineering-essentials/04-design-patterns/02-structural-patterns.md
       - software-engineering-essentials/04-design-patterns/03-behavioural-patterns.md
       - software-engineering-essentials/04-design-patterns/04-choosing-data-structures.md
+    - Software architecture:
+      - software-engineering-essentials/05-software-architecture/index.md
+      - software-engineering-essentials/05-software-architecture/01-what-software-architecture-is.md
+      - software-engineering-essentials/05-software-architecture/02-monoliths-and-layers.md
+      - software-engineering-essentials/05-software-architecture/03-soa-and-microservices.md
+      - software-engineering-essentials/05-software-architecture/04-event-driven-serverless-and-hexagonal.md
+      - software-engineering-essentials/05-software-architecture/05-cdns-load-balancers-and-caches.md
+      - software-engineering-essentials/05-software-architecture/06-queues-storage-and-concurrency.md
