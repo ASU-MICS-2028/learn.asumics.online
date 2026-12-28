@@ -16,8 +16,8 @@ Lessons go up topic by topic.
 2. [N-gram language models](02-n-gram-language-models/index.md): predicting the next word, perplexity, smoothing and low-resource languages
 3. [Transformers and large language models](03-transformers-and-llms/index.md): encoders and decoders, attention, pretraining and decoding
 4. [Adapting large language models](04-adapting-llms/index.md): instruction tuning, alignment, LoRA, domain adaptation and ethics
-5. Retrieval and RAG
-6. Agents
+5. [Retrieval and RAG](05-retrieval-and-rag/index.md): TF-IDF, BM25 and dense search, RAG, and prompting
+6. [Agents](06-agents/index.md): the agent loop, tools and MCP, safety, and building and testing a coding agent
 7. Speech recognition
 8. Low-resource speech
 9. Further topics
