@@ -78,7 +78,7 @@ What rules styles in or out is how well it must do those things. These are **qua
 
 The first two pull against each other. "Never double-book" wants one owner of the calendar, always asked; "keep booking offline" wants each desk to decide alone. You can't fully have both, so the design picks: a block of days is held for each desk while it's offline, and the rest is settled when it reconnects.
 
-Quality attributes get their own lesson in the next topic (Quality attributes: availability, performance, reliability, and how to write them down).
+Quality attributes get their own lesson in the next topic: [Quality attributes: availability, performance, reliability, and how to write them down](../06-software-quality/01-quality-attributes-and-scenarios.md).
 
 ## A short map of the styles
 

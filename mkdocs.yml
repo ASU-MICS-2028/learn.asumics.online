@@ -234,3 +234,9 @@ nav:
       - software-engineering-essentials/05-software-architecture/04-event-driven-serverless-and-hexagonal.md
       - software-engineering-essentials/05-software-architecture/05-cdns-load-balancers-and-caches.md
       - software-engineering-essentials/05-software-architecture/06-queues-storage-and-concurrency.md
+    - Software quality:
+      - software-engineering-essentials/06-software-quality/index.md
+      - software-engineering-essentials/06-software-quality/01-quality-attributes-and-scenarios.md
+      - software-engineering-essentials/06-software-quality/02-availability-and-the-nines.md
+      - software-engineering-essentials/06-software-quality/03-mtbf-and-mttr.md
+      - software-engineering-essentials/06-software-quality/04-series-parallel-and-reliability.md

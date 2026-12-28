@@ -16,5 +16,5 @@ Lessons go up topic by topic.
 3. [Agile and Scrum](03-agile-and-scrum/index.md): plan-driven or agile, Scrum, backlogs and estimating, and other agile methods
 4. [Design patterns](04-design-patterns/index.md): creational, structural and behavioural patterns, and choosing data structures
 5. [Software architecture](05-software-architecture/index.md): choosing a style, monoliths and layers, services, events and hexagonal designs, caches and load balancers, queues and storage
-6. Software quality
+6. [Software quality](06-software-quality/index.md): quality attributes, availability and the nines, MTBF and MTTR, series and parallel systems
 7. Testing, data and ethics
