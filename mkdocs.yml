@@ -119,3 +119,9 @@ nav:
       - cloud-computing/05-networking/index.md
       - cloud-computing/05-networking/01-vpcs-subnets-and-cidr.md
       - cloud-computing/05-networking/02-load-balancers-and-cdns.md
+    - Cloud security:
+      - cloud-computing/06-cloud-security/index.md
+      - cloud-computing/06-cloud-security/01-security-goals-and-shared-responsibility.md
+      - cloud-computing/06-cloud-security/02-identity-and-least-privilege.md
+      - cloud-computing/06-cloud-security/03-encryption-and-secrets.md
+      - cloud-computing/06-cloud-security/04-sensitive-data-and-the-law.md
