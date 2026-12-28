@@ -101,3 +101,8 @@ nav:
       - cloud-computing/01-cloud-foundations/index.md
       - cloud-computing/01-cloud-foundations/01-what-is-cloud-computing.md
       - cloud-computing/01-cloud-foundations/02-service-and-deployment-models.md
+    - Scale and failure:
+      - cloud-computing/02-scale-and-failure/index.md
+      - cloud-computing/02-scale-and-failure/01-scalability-elasticity-fault-tolerance.md
+      - cloud-computing/02-scale-and-failure/02-availability-and-disaster-recovery.md
+      - cloud-computing/02-scale-and-failure/03-cap-theorem-and-replication.md
