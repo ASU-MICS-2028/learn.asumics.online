@@ -26,7 +26,7 @@ These keep the lessons fair to our lecturers and classmates. `check.py` catches 
 - **No classmates' names.** Say "our group" or "Group 3". Every group gets its turn in "In the course", not just yours.
 - **No restricted data.** Don't link a repo that holds licensed datasets (for example the DHS extract, Zindi or Findex data, AfriSpeech), passwords or `.env` files.
 - **No contact details**: no emails, phone numbers, birthdays or home addresses.
-- **Plain writing.** Read [WRITING.md](WRITING.md) before you start. Short version: everyday words, explain every term, British spelling, no em dashes, and check every fact.
+- **Plain writing.** Read [WRITING.md](WRITING.md) before you start. Short version: everyday words, explain every term, British spelling, no em dashes, and check every fact. If a proper name contains a word on the avoid list (WCAG's "Robust" principle, a paper title), add `<!-- avoid-ok: proper name -->` at the end of that line and `check.py` will let it through.
 
 ## Licence
 
