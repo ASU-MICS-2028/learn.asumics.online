@@ -1,0 +1,23 @@
+# Natural Language Processing
+
+This course covered how computers work with human language, written and spoken: counting words to predict the next one, the transformers behind today's large language models, adapting those models to a job, retrieval and agents, and speech recognition for accents and languages most systems handle badly. There were no lecture slides. Much of the theory was set as written questions in each project, then tested in quizzes and oral defences.
+
+It was taught through three problems, each built by groups:
+
+- **A language model for a low-resource Ghanaian language.** Predicting the next word in a language with little text online, plus an English model tuned to one field.
+- **An app builder for non-developers.** Agents that turn a plain description into a working backend API.
+- **Dictation for hospital doctors.** Speech recognition that copes with African accents and medical words.
+
+## Topics
+
+Lessons go up topic by topic.
+
+1. [Language and computers](01-language-and-computers/index.md): what NLP is, tokens and word vectors
+2. [N-gram language models](02-n-gram-language-models/index.md): predicting the next word, perplexity, smoothing and low-resource languages
+3. Transformers and large language models
+4. Adapting large language models
+5. Retrieval and RAG
+6. Agents
+7. Speech recognition
+8. Low-resource speech
+9. Further topics
