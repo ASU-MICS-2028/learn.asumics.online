@@ -151,3 +151,15 @@ nav:
     - Further topics:
       - cloud-computing/12-further-topics/index.md
       - cloud-computing/12-further-topics/01-multi-cloud-ai-ops-and-quantum.md
+  - Natural Language Processing:
+    - natural-language-processing/index.md
+    - Language and computers:
+      - natural-language-processing/01-language-and-computers/index.md
+      - natural-language-processing/01-language-and-computers/01-what-is-nlp.md
+      - natural-language-processing/01-language-and-computers/02-tokens-and-word-vectors.md
+    - N-gram language models:
+      - natural-language-processing/02-n-gram-language-models/index.md
+      - natural-language-processing/02-n-gram-language-models/01-predicting-the-next-word.md
+      - natural-language-processing/02-n-gram-language-models/02-perplexity.md
+      - natural-language-processing/02-n-gram-language-models/03-smoothing-and-unknown-words.md
+      - natural-language-processing/02-n-gram-language-models/04-a-model-for-a-low-resource-language.md
