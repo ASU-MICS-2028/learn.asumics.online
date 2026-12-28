@@ -1,0 +1,26 @@
+# Cloud Computing
+
+This course covered how cloud systems are built and run: what the cloud is, how systems stay up when parts fail, containers, storage, networking, security, serverless, automation, running at scale, big data, and the internet of things. A lot of it was learnt by doing: from about halfway through, most weeks were hands-on labs rather than lectures.
+
+It was taught through three problems, each built and deployed by groups on a real cloud account:
+
+- **A platform for smallholder farmers.** Market prices, advice and orders for farmers with patchy mobile signal.
+- **Rural telehealth.** Video consultations and health records for clinics far from a hospital, where privacy law and weak networks both matter.
+- **A smart city for Accra.** Sensor data on traffic, waste and air, processed at scale and turned into decisions.
+
+## Topics
+
+Lessons go up topic by topic.
+
+1. [Cloud foundations](01-cloud-foundations/index.md): what the cloud is, and the service and deployment models
+2. Scale and failure
+3. Containers and microservices
+4. Storage and data
+5. Networking
+6. Cloud security
+7. Serverless and events
+8. DevOps and automation
+9. Running at scale
+10. Big data
+11. IoT, edge and machine learning
+12. Further topics
