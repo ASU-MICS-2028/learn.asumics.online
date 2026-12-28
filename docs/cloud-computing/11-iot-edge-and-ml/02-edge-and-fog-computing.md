@@ -226,6 +226,6 @@ The third prosit was a sensor system for a city, with readings from across Accra
 ## Further reading
 
 - [Fog Computing Conceptual Model (NIST SP 500-325)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.500-325.pdf), NIST's free definition of fog and where it sits between devices and the cloud
-- [Communication-efficient and privacy-preserving federated learning for medical image classification](https://journalofcloudcomputing.springeropen.com/articles/10.1186/s13677-025-00734-z), the open-access federated learning paper from our review
+- [Communication-efficient and privacy-preserving federated learning for medical image classification](https://doi.org/10.1186/s13677-025-00734-z), the open-access federated learning paper from our review
 - [EdgeNN source code](https://github.com/ChenyangZhang-cs/EdgeNN), the open-source code from the "Breaking the Edge" paper
 - [Federated learning comic](https://federated.withgoogle.com/), Google's free illustrated explainer
