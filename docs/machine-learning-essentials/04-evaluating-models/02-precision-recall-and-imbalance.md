@@ -133,7 +133,7 @@ In our credit-scoring problem, a mobile-money lender in Ghana wanted to decide f
 
 - Group 1 framed the decision around both kinds of harm (a wrong approval pushes a family into debt, a wrong refusal shuts them out of credit). They built a scorer that returns a probability with plain reasons, plus a live demo. [Group 1's repo](https://github.com/ASU-MICS-2028/mle-group-1-prosit-2)
 - Group 2 compared models by PR-AUC, keeping each customer's loans on one side when they tested. Their best models (a neural network at 0.207 and a random forest at 0.204) had ranges overlapping plain logistic regression at 0.175, so neither clearly beat it. [Group 2's repo](https://github.com/ASU-MICS-2028/mle-group-2-prosit-2)
-- Group 3 picked logistic regression from 14 candidates and set the threshold from a table of costs in cedis: decline when the chance of default is above 0.062. Their PR-AUC was 0.145 and their ROC-AUC 0.725, both measured on later loans held back by date. With a default rate of 1.63%, a PR-AUC of 0.145 is about 9 times what guessing would score. [Group 3's repo](https://github.com/ASU-MICS-2028/mle-group-3-prosit-2)
+- Group 3 picked logistic regression from 14 candidates and set the threshold from a table of costs in cedis: decline when the chance of default is above 0.062. Their PR-AUC was 0.145 and their ROC-AUC 0.725, both averaged over test folds of later loans, split by date. With a default rate of 1.63%, a PR-AUC of 0.145 is about 9 times what guessing would score. [Group 3's repo](https://github.com/ASU-MICS-2028/mle-group-3-prosit-2)
 
 The capstones carried the same habits:
 
