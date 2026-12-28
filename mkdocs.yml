@@ -176,3 +176,14 @@ nav:
       - natural-language-processing/04-adapting-llms/03-lora.md
       - natural-language-processing/04-adapting-llms/04-domain-adaptation.md
       - natural-language-processing/04-adapting-llms/05-llm-ethics.md
+    - Retrieval and RAG:
+      - natural-language-processing/05-retrieval-and-rag/index.md
+      - natural-language-processing/05-retrieval-and-rag/01-finding-documents-with-tf-idf.md
+      - natural-language-processing/05-retrieval-and-rag/02-bm25-and-dense-retrieval.md
+      - natural-language-processing/05-retrieval-and-rag/03-retrieval-augmented-generation.md
+      - natural-language-processing/05-retrieval-and-rag/04-prompting-and-chain-of-thought.md
+    - Agents:
+      - natural-language-processing/06-agents/index.md
+      - natural-language-processing/06-agents/01-from-chatbots-to-agents.md
+      - natural-language-processing/06-agents/02-tools-mcp-and-safety.md
+      - natural-language-processing/06-agents/03-building-and-testing-a-coding-agent.md
