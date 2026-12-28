@@ -187,3 +187,17 @@ nav:
       - natural-language-processing/06-agents/01-from-chatbots-to-agents.md
       - natural-language-processing/06-agents/02-tools-mcp-and-safety.md
       - natural-language-processing/06-agents/03-building-and-testing-a-coding-agent.md
+    - Speech recognition:
+      - natural-language-processing/07-speech-recognition/index.md
+      - natural-language-processing/07-speech-recognition/01-what-speech-recognition-is.md
+      - natural-language-processing/07-speech-recognition/02-from-sound-to-features.md
+      - natural-language-processing/07-speech-recognition/03-rnns-and-cnns-for-speech.md
+      - natural-language-processing/07-speech-recognition/04-ctc-and-language-models.md
+      - natural-language-processing/07-speech-recognition/05-encoder-decoder-and-whisper.md
+    - Low-resource speech:
+      - natural-language-processing/08-low-resource-speech/index.md
+      - natural-language-processing/08-low-resource-speech/01-self-supervised-speech-models.md
+      - natural-language-processing/08-low-resource-speech/02-fine-tuning-whisper.md
+    - Further topics:
+      - natural-language-processing/09-further-topics/index.md
+      - natural-language-processing/09-further-topics/01-test-time-compute-and-speech-generation.md

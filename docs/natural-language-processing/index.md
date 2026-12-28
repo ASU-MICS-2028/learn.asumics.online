@@ -18,6 +18,6 @@ Lessons go up topic by topic.
 4. [Adapting large language models](04-adapting-llms/index.md): instruction tuning, alignment, LoRA, domain adaptation and ethics
 5. [Retrieval and RAG](05-retrieval-and-rag/index.md): TF-IDF, BM25 and dense search, RAG, and prompting
 6. [Agents](06-agents/index.md): the agent loop, tools and MCP, safety, and building and testing a coding agent
-7. Speech recognition
-8. Low-resource speech
-9. Further topics
+7. [Speech recognition](07-speech-recognition/index.md): word error rate, spectrograms, RNNs and CNNs, CTC, and Whisper
+8. [Low-resource speech](08-low-resource-speech/index.md): self-supervised speech models and fine-tuning Whisper fairly
+9. [Further topics](09-further-topics/index.md): a short map of test-time compute, text-to-speech and speech translation
