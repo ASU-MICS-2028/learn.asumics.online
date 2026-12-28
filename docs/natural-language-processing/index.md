@@ -10,8 +10,6 @@ It was taught through three problems, each built by groups:
 
 ## Topics
 
-Lessons go up topic by topic.
-
 1. [Language and computers](01-language-and-computers/index.md): what NLP is, tokens and word vectors
 2. [N-gram language models](02-n-gram-language-models/index.md): predicting the next word, perplexity, smoothing and low-resource languages
 3. [Transformers and large language models](03-transformers-and-llms/index.md): encoders and decoders, attention, pretraining and decoding
