@@ -14,8 +14,8 @@ Lessons go up topic by topic.
 
 1. [Language and computers](01-language-and-computers/index.md): what NLP is, tokens and word vectors
 2. [N-gram language models](02-n-gram-language-models/index.md): predicting the next word, perplexity, smoothing and low-resource languages
-3. Transformers and large language models
-4. Adapting large language models
+3. [Transformers and large language models](03-transformers-and-llms/index.md): encoders and decoders, attention, pretraining and decoding
+4. [Adapting large language models](04-adapting-llms/index.md): instruction tuning, alignment, LoRA, domain adaptation and ethics
 5. Retrieval and RAG
 6. Agents
 7. Speech recognition

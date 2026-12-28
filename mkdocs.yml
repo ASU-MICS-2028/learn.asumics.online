@@ -163,3 +163,16 @@ nav:
       - natural-language-processing/02-n-gram-language-models/02-perplexity.md
       - natural-language-processing/02-n-gram-language-models/03-smoothing-and-unknown-words.md
       - natural-language-processing/02-n-gram-language-models/04-a-model-for-a-low-resource-language.md
+    - Transformers and large language models:
+      - natural-language-processing/03-transformers-and-llms/index.md
+      - natural-language-processing/03-transformers-and-llms/01-encoders-and-decoders.md
+      - natural-language-processing/03-transformers-and-llms/02-attention-and-transformers.md
+      - natural-language-processing/03-transformers-and-llms/03-pretraining-and-scale.md
+      - natural-language-processing/03-transformers-and-llms/04-decoding.md
+    - Adapting large language models:
+      - natural-language-processing/04-adapting-llms/index.md
+      - natural-language-processing/04-adapting-llms/01-instruction-tuning.md
+      - natural-language-processing/04-adapting-llms/02-alignment-rlhf-and-dpo.md
+      - natural-language-processing/04-adapting-llms/03-lora.md
+      - natural-language-processing/04-adapting-llms/04-domain-adaptation.md
+      - natural-language-processing/04-adapting-llms/05-llm-ethics.md
