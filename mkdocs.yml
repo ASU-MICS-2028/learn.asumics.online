@@ -125,3 +125,11 @@ nav:
       - cloud-computing/06-cloud-security/02-identity-and-least-privilege.md
       - cloud-computing/06-cloud-security/03-encryption-and-secrets.md
       - cloud-computing/06-cloud-security/04-sensitive-data-and-the-law.md
+    - Serverless and events:
+      - cloud-computing/07-serverless-and-events/index.md
+      - cloud-computing/07-serverless-and-events/01-serverless.md
+      - cloud-computing/07-serverless-and-events/02-event-driven-design.md
+    - DevOps and automation:
+      - cloud-computing/08-devops-and-automation/index.md
+      - cloud-computing/08-devops-and-automation/01-devops-and-ci-cd.md
+      - cloud-computing/08-devops-and-automation/02-infrastructure-as-code.md

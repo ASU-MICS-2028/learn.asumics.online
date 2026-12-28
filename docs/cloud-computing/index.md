@@ -18,8 +18,8 @@ Lessons go up topic by topic.
 4. [Storage and data](04-storage-and-data/index.md): storage types, SQL or NoSQL, and offline-first apps
 5. [Networking](05-networking/index.md): private cloud networks, subnets, load balancers and CDNs
 6. [Cloud security](06-cloud-security/index.md): security goals, shared responsibility, access, encryption and data protection
-7. Serverless and events
-8. DevOps and automation
+7. [Serverless and events](07-serverless-and-events/index.md): functions as a service, queues, topics, retries and idempotency
+8. [DevOps and automation](08-devops-and-automation/index.md): CI/CD pipelines and infrastructure as code
 9. Running at scale
 10. Big data
 11. IoT, edge and machine learning
