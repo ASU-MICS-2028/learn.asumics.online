@@ -201,3 +201,16 @@ nav:
     - Further topics:
       - natural-language-processing/09-further-topics/index.md
       - natural-language-processing/09-further-topics/01-test-time-compute-and-speech-generation.md
+  - Software Engineering Essentials:
+    - software-engineering-essentials/index.md
+    - Software engineering basics:
+      - software-engineering-essentials/01-software-engineering-basics/index.md
+      - software-engineering-essentials/01-software-engineering-basics/01-how-software-gets-built.md
+      - software-engineering-essentials/01-software-engineering-basics/02-requirements.md
+      - software-engineering-essentials/01-software-engineering-basics/03-modelling-a-system.md
+    - User experience design:
+      - software-engineering-essentials/02-user-experience-design/index.md
+      - software-engineering-essentials/02-user-experience-design/01-what-ux-design-is.md
+      - software-engineering-essentials/02-user-experience-design/02-inclusive-and-accessible-design.md
+      - software-engineering-essentials/02-user-experience-design/03-personas-and-scenarios.md
+      - software-engineering-essentials/02-user-experience-design/04-double-diamond-and-testing-with-users.md
