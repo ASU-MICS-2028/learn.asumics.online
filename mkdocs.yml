@@ -214,3 +214,9 @@ nav:
       - software-engineering-essentials/02-user-experience-design/02-inclusive-and-accessible-design.md
       - software-engineering-essentials/02-user-experience-design/03-personas-and-scenarios.md
       - software-engineering-essentials/02-user-experience-design/04-double-diamond-and-testing-with-users.md
+    - Agile and Scrum:
+      - software-engineering-essentials/03-agile-and-scrum/index.md
+      - software-engineering-essentials/03-agile-and-scrum/01-plan-driven-or-agile.md
+      - software-engineering-essentials/03-agile-and-scrum/02-scrum-roles-events-and-artefacts.md
+      - software-engineering-essentials/03-agile-and-scrum/03-backlogs-user-stories-and-estimates.md
+      - software-engineering-essentials/03-agile-and-scrum/04-xp-kanban-and-other-agile-methods.md

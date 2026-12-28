@@ -120,7 +120,7 @@ flowchart TB
 
 Done iteratively, the nephew might have built only the stock check in the first week, put it in front of five real customers, and learned about misspellings on day two, while he was still at home, instead of from campus.
 
-Neither approach is always right. Plan-driven work suits projects whose requirements are stable and which need full documents up front. Iterative work suits projects where nobody knows the full requirements yet, which is common for new products. Many real teams mix the two. The agile topic goes into how to choose (Plan-driven or agile: picking how to run a project, the first lesson in the agile and Scrum topic).
+Neither approach is always right. Plan-driven work suits projects whose requirements are stable and which need full documents up front. Iterative work suits projects where nobody knows the full requirements yet, which is common for new products. Many real teams mix the two. The agile topic goes into how to choose, in [Plan-driven or agile: picking how to run a project](../03-agile-and-scrum/01-plan-driven-or-agile.md).
 
 ## Why maintenance costs the most
 

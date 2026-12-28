@@ -132,7 +132,7 @@ A persona earns its keep when it settles an argument. Go back to the meeting at 
 
 "The farmer's son will do it." Akyiaa's grandson sets things up on weekend visits, but he isn't there on Thursday evening when she needs to book. So booking has to work for Akyiaa herself, with prices and a few short words she can read.
 
-Our class was taught to sum up each persona's needs in one sentence, in the shape agile teams use for user stories (covered in the lesson on backlogs, user stories, sprint goals and estimating): "As [the persona, with name and a detail or two], I want [the key features] so that [the goal]." For Akyiaa:
+Our class was taught to sum up each persona's needs in one sentence, in the shape agile teams use for user stories (covered in the lesson on [backlogs, user stories, sprint goals and estimating](../03-agile-and-scrum/03-backlogs-user-stories-and-estimates.md)): "As [the persona, with name and a detail or two], I want [the key features] so that [the goal]." For Akyiaa:
 
 > As Akyiaa, a 58-year-old oil palm farmer with a button phone, I want to see today's price and book a drop-off time by dialling a short code, so that I don't pay for a truck trip that ends in a long queue or a lower price.
 

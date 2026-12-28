@@ -167,7 +167,7 @@ You'll almost always find more requirements than you have time to build. **MoSCo
 
 The test for a Must is blunt: if you launched without it, would the system still be worth using? If the answer is yes, it's a Should.
 
-MoSCoW was devised by Dai Clegg in 1994 and spread through a project method called DSDM (the Dynamic Systems Development Method). The later lesson on backlogs, user stories and estimates uses it on a backlog.
+MoSCoW was devised by Dai Clegg in 1994 and spread through a project method called DSDM (the Dynamic Systems Development Method). The later lesson on [backlogs, user stories and estimates](../03-agile-and-scrum/03-backlogs-user-stories-and-estimates.md) uses it on a backlog.
 
 ## Tracing a requirement
 
@@ -193,7 +193,7 @@ What causes trouble is a change that only lives in someone's head or a WhatsApp 
 3. Rank it with MoSCoW against everything else. If it becomes a Must, something else usually has to drop to make room.
 4. Agree the change with the person paying, then update the requirements, the design and the tests together.
 
-How formal this is depends on whether the project is plan-driven or agile, which the later lesson on plan-driven and agile projects compares.
+How formal this is depends on whether the project is plan-driven or agile, which the later lesson on [plan-driven and agile projects](../03-agile-and-scrum/01-plan-driven-or-agile.md) compares.
 
 ## In the course
 
