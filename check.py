@@ -4,7 +4,7 @@
 
 Lessons are docs/<course>/<NN-topic>/<NN-lesson>.md (not index.md). They need front matter and the
 required sections in order (pages with kind: pointer need only What it is, In the course and Further reading). Every .md page gets the text rules: no phone numbers, emails, course codes,
-em dashes, words on WRITING.md's avoid list, or names from the gitignored forbidden.local.txt next to docs/. Every page must be in mkdocs.yml nav.
+em dashes, words on WRITING.md's avoid list, or names (whole words) from the gitignored forbidden.local.txt next to docs/. Every page must be in mkdocs.yml nav.
 """
 import re
 import sys
@@ -58,7 +58,7 @@ def text_rules(text, names):
             if not in_url(m):
                 errs.append(f"line {n}: {m.group()!r} is on the avoid list in WRITING.md")
         low = line.lower()
-        errs += [f"line {n}: name from forbidden.local.txt" for name in names if name in low]
+        errs += [f"line {n}: name from forbidden.local.txt" for name in names if re.search(rf"\b{re.escape(name)}\b", low)]
     return errs
 
 

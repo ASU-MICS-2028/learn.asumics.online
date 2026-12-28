@@ -119,6 +119,14 @@ def test_forbidden_local(tmp_path):
     assert len(errs) == 1
 
 
+def test_forbidden_local_matches_whole_words_only(tmp_path):
+    (tmp_path / "forbidden.local.txt").write_text("Etse\n")
+    p, docs = lesson(tmp_path, text="Get a free certificate from letsencrypt.org.")
+    assert check_file(p, docs) == []
+    p, docs = lesson(tmp_path, text="Ask Mr Etse.")
+    assert len(check_file(p, docs)) == 1
+
+
 def test_index_pages_get_text_rules_only(tmp_path):
     docs = tmp_path / "docs"
     idx = docs / "machine-learning-essentials" / "index.md"
