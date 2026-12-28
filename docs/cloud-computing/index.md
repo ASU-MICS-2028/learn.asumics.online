@@ -16,7 +16,7 @@ Lessons go up topic by topic.
 2. [Scale and failure](02-scale-and-failure/index.md): scalability, availability maths, disaster recovery and the CAP theorem
 3. [Containers and microservices](03-containers-and-microservices/index.md): virtual machines, Docker, Kubernetes and microservices
 4. [Storage and data](04-storage-and-data/index.md): storage types, SQL or NoSQL, and offline-first apps
-5. Networking
+5. [Networking](05-networking/index.md): private cloud networks, subnets, load balancers and CDNs
 6. Cloud security
 7. Serverless and events
 8. DevOps and automation
