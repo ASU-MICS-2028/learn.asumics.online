@@ -14,8 +14,8 @@ Lessons go up topic by topic.
 
 1. [Cloud foundations](01-cloud-foundations/index.md): what the cloud is, and the service and deployment models
 2. [Scale and failure](02-scale-and-failure/index.md): scalability, availability maths, disaster recovery and the CAP theorem
-3. Containers and microservices
-4. Storage and data
+3. [Containers and microservices](03-containers-and-microservices/index.md): virtual machines, Docker, Kubernetes and microservices
+4. [Storage and data](04-storage-and-data/index.md): storage types, SQL or NoSQL, and offline-first apps
 5. Networking
 6. Cloud security
 7. Serverless and events

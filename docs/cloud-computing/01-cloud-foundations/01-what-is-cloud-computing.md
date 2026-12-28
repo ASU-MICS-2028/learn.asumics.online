@@ -176,9 +176,9 @@ We learnt this in the first week. The lecture and slides walked through the hist
 
 The first prosit asked each team to design a platform that connects smallholder farmers with the people who advise them, for farmers on patchy mobile networks. Here is one thing each group did that connects to this lesson.
 
-- When choosing a provider, Group 1 ruled out Google Cloud because setting up billing from Ghana asked for a USD 30 prepayment. [Group 1's AgroConnect repo](https://github.com/ASU-MICS-2028/cc-group-1-prosit-1)
+- When choosing a provider, Group 1 ruled out Google Cloud because setting up billing from Ghana asked for a USD 30 prepayment. [Group 1's farmer platform repo](https://github.com/ASU-MICS-2028/cc-group-1-prosit-1)
 - Group 2's work on the farmer platform isn't public. On their later smart-city system they chose not to add a NAT gateway (a paid AWS part that lets machines in a private network reach the internet), because it costs about USD 32 a month and nothing in their private network needed the internet. [Group 2's smart-city repo](https://github.com/ASU-MICS-2028/cc-group-2-prosit-3)
-- Group 3's Terraform sets a USD 100 monthly AWS budget for their farmer app. It sends a warning when forecast spend passes USD 50, and a critical alert once actual spend passes USD 100. It also leaves free-tier credits out of the count, so credits can't hide real spend. [Group 3's AgroConnect repo](https://github.com/ASU-MICS-2028/cc-group-3-prosit-1)
+- Group 3's Terraform sets a USD 100 monthly AWS budget for their farmer app. It sends a warning when forecast spend passes USD 50, and a critical alert once actual spend passes USD 100. It also leaves free-tier credits out of the count, so credits can't hide real spend. [Group 3's farmer platform repo](https://github.com/ASU-MICS-2028/cc-group-3-prosit-1)
 
 ## Revision
 

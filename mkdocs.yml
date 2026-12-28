@@ -106,3 +106,12 @@ nav:
       - cloud-computing/02-scale-and-failure/01-scalability-elasticity-fault-tolerance.md
       - cloud-computing/02-scale-and-failure/02-availability-and-disaster-recovery.md
       - cloud-computing/02-scale-and-failure/03-cap-theorem-and-replication.md
+    - Containers and microservices:
+      - cloud-computing/03-containers-and-microservices/index.md
+      - cloud-computing/03-containers-and-microservices/01-virtual-machines-and-containers.md
+      - cloud-computing/03-containers-and-microservices/02-kubernetes-basics.md
+      - cloud-computing/03-containers-and-microservices/03-microservices.md
+    - Storage and data:
+      - cloud-computing/04-storage-and-data/index.md
+      - cloud-computing/04-storage-and-data/01-storage-types-and-databases.md
+      - cloud-computing/04-storage-and-data/02-offline-first-and-sync.md
