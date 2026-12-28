@@ -95,3 +95,9 @@ nav:
       - machine-learning-essentials/08-further-topics/index.md
       - machine-learning-essentials/08-further-topics/01-autoencoders.md
       - machine-learning-essentials/08-further-topics/02-machine-learning-at-the-edge.md
+  - Cloud Computing:
+    - cloud-computing/index.md
+    - Cloud foundations:
+      - cloud-computing/01-cloud-foundations/index.md
+      - cloud-computing/01-cloud-foundations/01-what-is-cloud-computing.md
+      - cloud-computing/01-cloud-foundations/02-service-and-deployment-models.md
