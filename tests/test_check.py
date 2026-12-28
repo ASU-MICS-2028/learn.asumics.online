@@ -127,6 +127,13 @@ def test_forbidden_local_matches_whole_words_only(tmp_path):
     assert len(check_file(p, docs)) == 1
 
 
+def test_avoid_list_can_be_waived_for_a_proper_name(tmp_path):
+    p, docs = lesson(tmp_path, text="WCAG's fourth principle is Robust.")
+    assert len(check_file(p, docs)) == 1
+    p, docs = lesson(tmp_path, text="WCAG's fourth principle is Robust. <!-- avoid-ok: proper name -->")
+    assert check_file(p, docs) == []
+
+
 def test_index_pages_get_text_rules_only(tmp_path):
     docs = tmp_path / "docs"
     idx = docs / "machine-learning-essentials" / "index.md"
