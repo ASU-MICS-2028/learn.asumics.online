@@ -5,10 +5,10 @@ topic: software-quality
 order: 3
 video: {type: animation, youtube: null}
 sources:
-  - KB/ashesi/notes/Software Engineering Essentials/Lectures/Lecture 18.md (04:59 to 16:16 reading a graph of up and down segments, with argument over what MTBF covers; 20:26 to 27:57 state your assumptions first, repairable or not; 24:06 to 29:40 acknowledging and diagnosing; summary line 27, round only at the end)
+  - KB/ashesi/notes/Software Engineering Essentials/Lectures/Lecture 18.md (04:59 to 16:16 reading a graph of up and down segments; 20:26 to 27:57 state your assumptions first, repairable or not; 24:06 to 29:40 acknowledging and diagnosing; summary line 27, round only at the end)
   - KB/ashesi/notes/Software Engineering Essentials/Lectures/Lecture 17.md (52:05 to 55:16 MTBF runs between failures, repair inside it)
-  - School/Software Engineering Essentials/Quiz 4_Software Quality Estimations - Rubric.md (the two rulings only; no quiz numbers used)
-  - ~/Projects/School/lessons/se-outline.md ruling 7; se-taught.md D3
+  - School/Software Engineering Essentials/Quiz 4_Software Quality Estimations - Rubric.md (the lecturer's confirmation after the quiz only; no quiz questions or numbers used)
+  - School/lessons/se-outline.md ruling 7 (updated 28 Dec, the lesson works failure to failure as the class did) and se-taught.md D3
   - github.com/ASU-MICS-2028/se-company-a-capstone docs/quality/availability-and-reliability.md (lines 120 to 129)
   - github.com/ASU-MICS-2028/se-company-b-capstone, branch dev, docs/test/09-availability-results.md (lines 56, 79)
   - atlassian.com/incident-management/kpis/common-metrics (MTBF as operational time over failures; MTTR's several meanings)
@@ -19,7 +19,7 @@ sources:
 
 ## What you'll learn
 
-How to read the failure numbers MTTF, MTTR and MTBF off a timeline of up and down stretches, and how they give availability. Then the rule this course used for MTBF, why it gives a different answer from the same timeline, and why you should say which rule you're using before you start.
+How to read MTBF and MTTR off a timeline of up and down stretches, counting MTBF from one failure to the next as this course did, and how they give availability. Then the other meanings of MTBF you'll meet elsewhere, and why you should say which one you're using before you start.
 
 ## Before you start
 
@@ -29,7 +29,7 @@ Read [Quality attributes and scenarios](01-quality-attributes-and-scenarios.md) 
 
 Ewurabena Asmah runs a cyber café in Enchi: eight computers, a printer, a binding machine and one internet link. A small program on the counter computer checks the link every minute and logs when it drops and returns.
 
-The district office of a timber company wants to rent two of her computers every afternoon to upload its haulage records, and the manager asks: "How often does your internet break, and how long does it stay broken?" From last Tuesday's log, her two attendants each work out the "mean time between failures": one says 150 minutes, the other 125. Their availability figures are 90% and 89.29%.
+The district office of a timber company wants to rent two of her computers every afternoon to upload its haulage records, and the manager asks: "How often does your internet break, and how long does it stay broken?" From last Tuesday's log, her two attendants each work out the "mean time between failures": one says 125 minutes, the other 150. Their availability figures don't match either.
 
 Neither made an arithmetic slip. Which one should Ewurabena give the manager?
 
@@ -75,34 +75,43 @@ Before any formula, read the stretches off and write them down. Times stay in mi
 - Down stretches: 15, 20, 10, 15. Total down time: 60 minutes.
 - Check: \(540 + 60 = 600\), the whole window.
 
-## The standard definitions
+## MTTR and MTBF, failure to failure
 
 **Mean time to repair (MTTR)** is the average length of a down stretch: from the moment the system fails to the moment it works normally again.
 
 $$\text{MTTR} = \frac{\text{total down time}}{\text{number of failures}} = \frac{15 + 20 + 10 + 15}{4} = \frac{60}{4} = 15 \text{ minutes}$$
 
-For a repairable system, MTTF becomes the average up stretch: total up time divided by the number of failures.
+**Mean time between failures (MTBF)** is the average time from the start of one failure to the start of the next. Each gap holds one repair (its down part) and then one up stretch. This is how the course counted it, and how this lesson counts it. The failures started at 08:35, 10:50, 12:40 and 14:50, so there are three gaps:
 
-$$\text{MTTF} = \frac{\text{total up time}}{\text{number of failures}} = \frac{540}{4} = 135 \text{ minutes}$$
+| From | To | Gap | Inside it |
+|---|---|---|---|
+| 08:35 | 10:50 | 135 min | 15 down, then 120 up |
+| 10:50 | 12:40 | 110 min | 20 down, then 90 up |
+| 12:40 | 14:50 | 130 min | 10 down, then 120 up |
 
-(The last up stretch, from 15:05, hadn't ended in a failure when the café closed. The usual way is to count its minutes but not a failure.)
+$$\text{MTBF} = \frac{135 + 110 + 130}{3} = \frac{375}{3} = 125 \text{ minutes}$$
 
-**Mean time between failures (MTBF)** has two standard meanings, and both are common.
-
-1. Up time per failure. Many guides, Atlassian's incident metrics page among them, define MTBF as total operational time over the number of failures: 135 minutes here, the MTTF's number.
-2. One whole cycle. Reliability texts that keep MTTF separate count MTBF from one failure to the next, a repair plus an up stretch: \(\text{MTBF} = \text{MTTF} + \text{MTTR} = 135 + 15 = 150\) minutes, or the whole window shared over the failures, \(600 / 4\). This is the first attendant's 150.
+That's the first attendant's 125. The down parts of the gaps average \((15 + 20 + 10)/3 = 15\) minutes, the same as the MTTR over all four failures, so each gap is, on average, 15 minutes of repair and \(125 - 15 = 110\) minutes up. (The fourth failure, at 14:50, starts no gap, because the next failure falls outside the window. Its 15 minutes still count in MTTR.)
 
 ## Availability from the same numbers
 
-**Availability** is the share of time the system was up. Straight off the timeline:
+**Availability** is the share of time the system was up. With a failure-to-failure MTBF, take the repair out of the gap and see what's left:
+
+$$A = \frac{\text{MTBF} - \text{MTTR}}{\text{MTBF}} = \frac{125 - 15}{125} = \frac{110}{125} = 0.88 = 88\%$$
+
+That's the up share of the 375 minutes from 08:35 to 14:50: 330 up, 45 down, and \(330/375 = 0.88\).
+
+Or skip the averages and read the whole day off the timeline:
 
 $$A = \frac{\text{total up time}}{\text{total time}} = \frac{540}{600} = 0.9 = 90\%$$
 
-From the averages, each meaning of MTBF has its own formula, and both give the same answer:
+The two differ because of the edges of the window. The gaps leave out the 95 minutes before 08:35 and the 130 minutes from 14:50 to 17:00, and those 225 minutes were mostly up (210 of them). So say which stretch your figure covers. The edges can push either way: the last outage always falls outside the gaps, so if it's a long one, the gap figure can come out higher than the whole day's.
 
-$$\text{Meaning 1: } A = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}} = \frac{135}{135 + 15} = 0.9 \qquad \text{Meaning 2: } A = \frac{\text{MTTF}}{\text{MTBF}} = \frac{135}{150} = 0.9$$
+One trap: the formula you'll see most often is \(A = \text{MTBF} / (\text{MTBF} + \text{MTTR})\). It only fits when MTBF means up time alone (next section). Put a failure-to-failure 125 into it and you get \(125/140 \approx 0.892857\), which counts each repair twice: once inside the 125 on top, and again when MTTR is added underneath.
 
-Either way the number on top is the average up stretch, with no repair inside it. The common formula \(A = \text{MTBF} / (\text{MTBF} + \text{MTTR})\) is only right with meaning 1.
+Two habits from the course. Keep times in the unit you're given: this log is in minutes, so work in minutes, and a log in seconds stays in seconds. And round only at the last step, as Lecture 18 advised.
+
+Ewurabena can give the manager this, with its assumption written first: "MTBF 125 minutes, counted from one failure to the next with repair included; MTTR 15 minutes; up 540 of 600 minutes on Tuesday (90%)".
 
 ## What MTTR is made of
 
@@ -118,41 +127,26 @@ Of the 20 minutes down, 12 went on nobody knowing, and the fix took two. That's 
 
 For Ewurabena, the cheapest gain is to make her checking program beep at the counter, or send her an SMS, when the link drops. Cloud Computing's [monitoring and SLOs lesson](../../cloud-computing/09-running-at-scale/02-monitoring-and-slos.md) covers alerts like this.
 
-## The course's rule: state your assumption first
+## Other meanings of MTBF: state your assumption first
 
-Now the second attendant's 125. She read MTBF the way the course ruled after Quiz 4: from the start of one failure to the start of the next, with the repair inside the gap. The failures started at 08:35, 10:50, 12:40 and 14:50, so the gaps are:
+Now the second attendant's 150. Outside this course you'll meet two other meanings of MTBF, and both are common.
 
-| From | To | Gap | Inside it |
+1. Up time per failure. Many guides, Atlassian's incident metrics page among them, define MTBF as total operational time over the number of failures: \(540 / 4 = 135\) minutes. With this meaning the usual formula works: \(135/(135 + 15) = 0.9\).
+2. A whole cycle, MTTF + MTTR. Reliability texts that keep MTTF as its own number use the whole window: MTTF \(= 540/4 = 135\), so MTBF \(= 135 + 15 = 150\), the same as \(600/4\). That's the second attendant's answer, and \(A = \text{MTTF}/\text{MTBF} = 135/150 = 0.9\).
+
+The 150 and the 125 share an idea, a repair plus an up stretch. They differ only because 150 spreads the whole day, edges included, over the four failures, while 125 uses the three complete gaps. Up-time MTBF (135) is a different quantity: it has no repair in it at all.
+
+| | MTBF | What it covers | Availability |
 |---|---|---|---|
-| 08:35 | 10:50 | 135 min | 15 down, then 120 up |
-| 10:50 | 12:40 | 110 min | 20 down, then 90 up |
-| 12:40 | 14:50 | 130 min | 10 down, then 120 up |
+| Failure to failure (this course) | 125 min | three gaps, 08:35 to 14:50, repair included | \((125 - 15)/125 = 88\%\) of that stretch |
+| Up time per failure (Atlassian) | 135 min | whole day, up time only | \(135/150 = 90\%\) |
+| MTTF + MTTR | 150 min | whole day, repair included | \(135/150 = 90\%\) |
 
-$$\text{MTBF}_{\text{course}} = \frac{135 + 110 + 130}{3} = \frac{375}{3} = 125 \text{ minutes}$$
-
-MTTR is still 15 minutes. As the course marked it, that MTBF goes into the availability formula:
-
-$$A_{\text{course}} = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}} = \frac{125}{125 + 15} = \frac{125}{140} \approx 0.892857 \approx 89.29\%$$
-
-The 150 against 125 isn't a difference in meaning: over the same three gaps, meaning 2 also gives 125. The MTBF numbers differ because of the edges of the window: the course reading drops the 95 minutes before the first failure and the 130 minutes after the last. Side by side:
-
-| | Meaning 2, whole window | Course rule |
-|---|---|---|
-| MTBF | 150 min (600 over 4 failures) | 125 min (08:35 to 14:50 over 3 gaps) |
-| On top of the fraction | MTTF, 135 (up time only) | MTBF, 125 (repair included) |
-| Availability | 90% | 89.29% |
-
-The real difference is what goes on top of the fraction. Each gap already holds a repair, so putting it on top and adding MTTR underneath counts that repair as up time and as down time, which pulls the figure down. To get availability from a failure-to-failure MTBF, take the repair out first: \((125 - 15)/125 = 0.88\), the up share of the 375 minutes between 08:35 and 14:50 (330 up, 45 down).
-
-The edges can push either way. Here the dropped minutes were mostly up time (210 of 225), so they pulled the course figure down further. But the last outage always falls outside the gaps, so if it's a long one the course figure can come out higher than the true share, as in practice question 2.
-
-The course's second rule: keep times in the unit you're given. A log in seconds is worked in seconds, not turned into minutes. Lecture 18 added a habit worth keeping: round only at the last step.
-
-Ewurabena should give the manager the 90%, because it covers the whole day, and say how it was worked out: "total up time over total time, Tuesday's 600-minute log, four failures". In the course, use the course rule, since that's how it was marked, and write the assumption down before the first sum: "MTBF taken from one failure to the next, repair included; times in minutes as given".
+So before the first sum, write your assumption: "MTBF counted from one failure to the next, repair included; times in minutes as given".
 
 ## Checking it in Python
 
-Both readings, so you can change the log and see what moves:
+Change the log and see what moves:
 
 ```python
 # Each outage: (minute the link went, minute it was back), counted from 07:00
@@ -161,34 +155,29 @@ window = 600  # 07:00 to 17:00, in minutes, the unit the log uses
 
 down = sum(back - went for went, back in outages)
 up = window - down
-n = len(outages)
+mttr = down / len(outages)
 
-# Standard definitions
-mttr = down / n
-mttf = up / n                 # average up stretch (also MTBF, meaning 1)
-mtbf = mttf + mttr            # MTBF, meaning 2: one whole cycle
-print("down", down, "up", up)
-print("MTTR", mttr, "MTTF", mttf, "MTBF", mtbf)
-print("A = MTTF/(MTTF+MTTR) =", mttf / (mttf + mttr))
-print("A = up/window        =", up / window)
-
-# Course rule: MTBF from one failure to the next, repair included
+# Failure to failure: from each failure's start to the next, repair included
 starts = [went for went, _ in outages]
 gaps = [b - a for a, b in zip(starts, starts[1:])]
-mtbf_course = sum(gaps) / len(gaps)
-print("gaps", gaps, "MTBF", round(mtbf_course, 4))
-print("A = MTBF/(MTBF+MTTR) =", round(mtbf_course / (mtbf_course + mttr), 4))
-print("A = (MTBF-MTTR)/MTBF =", round((mtbf_course - mttr) / mtbf_course, 4))
+mtbf = sum(gaps) / len(gaps)
+print("gaps", gaps, "MTBF", mtbf, "MTTR", mttr)
+print("A = (MTBF-MTTR)/MTBF =", (mtbf - mttr) / mtbf)
+print("A = up/window        =", up / window)
+print("trap MTBF/(MTBF+MTTR) =", round(mtbf / (mtbf + mttr), 6))
+
+# Other meanings, over the whole window
+mtbf_uptime = up / len(outages)          # Atlassian: up time per failure
+mtbf_cycle = mtbf_uptime + mttr          # MTTF + MTTR
+print("up-time MTBF", mtbf_uptime, "cycle MTBF", mtbf_cycle)
 ```
 
 ```text
-down 60 up 540
-MTTR 15.0 MTTF 135.0 MTBF 150.0
-A = MTTF/(MTTF+MTTR) = 0.9
-A = up/window        = 0.9
-gaps [135, 110, 130] MTBF 125.0
-A = MTBF/(MTBF+MTTR) = 0.8929
+gaps [135, 110, 130] MTBF 125.0 MTTR 15.0
 A = (MTBF-MTTR)/MTBF = 0.88
+A = up/window        = 0.9
+trap MTBF/(MTBF+MTTR) = 0.892857
+up-time MTBF 135.0 cycle MTBF 150.0
 ```
 
 ## What counts as a failure
@@ -197,9 +186,7 @@ Every number above depends on what counts as "down". A strict rule that calls a 
 
 ## In the course
 
-MTBF and MTTR were taught in Lecture 18 (about 3 December) by a second instructor. The class read MTBF and MTTR off a graph and argued over whether the stretch before the first failure and the repair time belong in it (04:59 to 16:16). He split systems into repairable and non-repairable, with MTTF for non-repairable ones, and told the class to give their assumptions first because people count MTBF differently (20:26 to 27:57). He also named the time to acknowledge and to diagnose (24:06 to 29:40). A few days earlier, in Lecture 17, the lecturer had described MTBF as running from one failure to the next, repair inside it (52:05 to 55:16).
-
-Quiz 4 (7 December) asked students to read MTBF and MTTR off a graph. Afterwards the lecturer ruled that MTBF runs from one failure to the next with repair included, and that times stay in the unit given: the course rule above.
+MTBF and MTTR were taught in Lecture 18 (about 3 December) by a second instructor, who had the class read them off a graph of up and down segments (04:59 to 16:16). He split systems into repairable and non-repairable, with MTTF for non-repairable ones, and told the class to give their assumptions first because people count MTBF differently (20:26 to 27:57). He also named the time to acknowledge and to diagnose (24:06 to 29:40). The class used failure to failure, which was the lecturer's preference: in Lecture 17 he had described MTBF as running from one failure to the next, repair inside it (52:05 to 55:16). After Quiz 4 (7 December) he confirmed it: MTBF runs from one failure to the next with the repair included, and times stay in the unit given.
 
 In the final project, both companies measured these numbers.
 
@@ -210,10 +197,9 @@ In the final project, both companies measured these numbers.
 
 **Key points**
 
-- Read the up and down stretches off the timeline first, and check they fill the window.
-- MTTR is the average down stretch and MTTF the average up stretch. MTBF means either up time per failure (MTTF's number) or a whole cycle, MTTF + MTTR.
-- Availability is total up time over total time. Whichever MTBF you use, the number on top of the fraction must be up time only.
-- The course rule (failure to failure, repair included, units as given) counts repair twice and drops the window's edges. State your rule before you start.
+- Read the stretches off the timeline first. MTTR is the average down stretch. MTBF, as this course counts it, runs from one failure to the next, with a repair inside each gap.
+- With a failure-to-failure MTBF, availability is (MTBF − MTTR)/MTBF over the gaps, or total up time over total time for the whole window. The edges can make these differ.
+- MTBF/(MTBF + MTTR) only fits an up-time-only MTBF; with failure to failure it counts repair twice. Write your assumption first, keep the unit given, and round at the end.
 - Much of MTTR is usually the time before anyone acts, so faster detection is a cheap gain.
 - A strict rule for "down" makes MTBF short; report the rule with the result.
 
@@ -222,20 +208,20 @@ In the final project, both companies measured these numbers.
 - **Repairable system**: one that can be fixed and put back into service after a failure, like most software.
 - **MTTF (mean time to failure)**: the average time a system runs before it fails; for a repairable system, the average up stretch.
 - **MTTR (mean time to repair)**: the average time from a failure until the system works normally again, including noticing, diagnosing and fixing.
-- **MTBF (mean time between failures)**: either the up time per failure or the average time from one failure to the next (MTTF + MTTR); say which.
+- **MTBF (mean time between failures)**: in this course, the average time from the start of one failure to the start of the next, repair included. Elsewhere it can mean up time per failure, or MTTF + MTTR over a whole window; say which.
 - **Availability**: the share of time a system is up, total up time over total time.
 
 **Practice questions**
 
-1. A maize mill in Dadieso takes orders through a small web page. It's watched from 08:00 to 17:00 (540 minutes) and is down from 09:10 to 09:30, from 12:00 to 12:05 and from 15:40 to 16:15. Find MTTR, MTTF, MTBF in both standard meanings, and availability.
+1. A maize mill in Dadieso takes orders through a small web page. It's watched from 08:00 to 17:00 (540 minutes) and is down from 09:10 to 09:30, from 12:00 to 12:10 and from 15:40 to 15:55. Counting MTBF from one failure to the next, find MTBF, MTTR and availability.
 
     ??? note "Answer"
-        Down stretches: 20, 5 and 35 minutes, total 60. Up time is \(540 - 60 = 480\) minutes. With 3 failures, MTTR \(= 60/3 = 20\) minutes and MTTF \(= 480/3 = 160\) minutes. MTBF is 160 minutes as up time per failure, or \(160 + 20 = 180\) minutes as a whole cycle (\(540/3\)). Availability \(= 480/540 \approx 0.888889\), about 88.89%, the same as \(160/(160 + 20)\) and \(160/180\).
+        Down stretches: 20, 10 and 15 minutes, total 45, so MTTR \(= 45/3 = 15\) minutes. The failures start at 09:10, 12:00 and 15:40, so the gaps are 170 and 220 minutes and MTBF \(= (170 + 220)/2 = 195\) minutes. Availability \(= (195 - 15)/195 = 180/195 \approx 0.923077\), about 92.31%. Check: from 09:10 to 15:40 is 390 minutes with 30 down, and \(360/390 \approx 0.923077\).
 
-2. Take the same page and use the course rule: MTBF from one failure to the next, repair included, times in minutes. Find MTBF and the availability the course formula gives. Then explain why it differs from your answer to question 1.
+2. For the same page, find availability for the whole 540 minutes, and MTBF in the two other meanings (up time per failure, and MTTF + MTTR). Why isn't the whole-day figure 92.31%? And what's wrong with \(195/(195 + 15)\)?
 
     ??? note "Answer"
-        The failures start at 09:10, 12:00 and 15:40, so the gaps are 170 and 220 minutes. MTBF \(= (170 + 220)/2 = 195\) minutes. MTTR is still 20, so \(A = 195/(195 + 20) = 195/215 \approx 0.906977\), about 90.70%, against 88.89%. Counting the repair twice pulls it down, but the gaps hold only 25 of the 60 down minutes (the 35-minute outage at 15:40 falls outside), so this time it comes out higher.
+        Up time is \(540 - 45 = 495\) minutes, so whole-day availability \(= 495/540 \approx 0.916667\), about 91.67%. Up-time MTBF \(= 495/3 = 165\) minutes; MTTF + MTTR \(= 165 + 15 = 180\) minutes (\(540/3\)), and \(165/180\) gives the same 91.67%. The gaps leave out 08:00 to 09:10 and 15:40 to 17:00. Those 150 minutes hold the 15-minute outage at 15:40, 10% down, against 30 of 390 (about 7.7%) inside the gaps, so the whole day comes out lower. \(195/210 \approx 0.928571\) counts each repair twice, because the 195 already includes it.
 
 3. A furniture maker in Asankragwa takes orders through an online form. The form's server restarts in 3 seconds after a crash, yet its MTTR over three months is 2 hours. The owner wants a faster server. What would you check first, and what would you suggest instead?
 
