@@ -86,3 +86,8 @@ nav:
       - machine-learning-essentials/06-neural-networks/03-convolutional-neural-networks.md
       - machine-learning-essentials/06-neural-networks/04-training-cnns.md
       - machine-learning-essentials/06-neural-networks/05-cnn-architectures.md
+    - Beyond CNNs:
+      - machine-learning-essentials/07-beyond-cnns/index.md
+      - machine-learning-essentials/07-beyond-cnns/01-recurrent-neural-networks.md
+      - machine-learning-essentials/07-beyond-cnns/02-transformers-and-attention.md
+      - machine-learning-essentials/07-beyond-cnns/03-reinforcement-learning.md

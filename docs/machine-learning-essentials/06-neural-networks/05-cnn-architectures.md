@@ -169,7 +169,7 @@ Not every job needs 152 layers: with a few thousand X-rays, a small ResNet-18 or
 
 ## 2020: vision transformers
 
-Transformers came from language, where they read a sentence as a list of word pieces called tokens. Their main part, **attention**, lets every token look at every other token and decide which ones matter to it. (A later lesson in this course, "Transformers and attention", explains how.)
+Transformers came from language, where they read a sentence as a list of word pieces called tokens. Their main part, **attention**, lets every token look at every other token and decide which ones matter to it. ([Transformers and attention](../07-beyond-cnns/02-transformers-and-attention.md) explains how.)
 
 In 2020, a Google team dropped convolutions altogether. Their vision transformer (ViT) cuts an image into squares of 16 by 16 pixels, called **patches**, and treats each patch like a word (the paper is titled "An image is worth 16x16 words"). Each patch becomes a list of numbers, gets a tag saying where in the picture it came from, and goes into a standard transformer.
 
