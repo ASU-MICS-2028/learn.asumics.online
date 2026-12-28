@@ -205,7 +205,7 @@ Put the features on the same scale first (the `StandardScaler` line), or the pen
 - Stop training early, once the validation score stops improving ([gradient descent](02-gradient-descent.md)).
 - Use a simpler model: a lower degree, fewer features, or a shallower tree (see [decision trees](04-decision-trees.md)). Averaging many trees, as [random forests](05-random-forests-and-boosting.md) do, also cuts variance.
 - Get more data, as the 200-hour line showed.
-- Neural networks have their own tricks (dropout, batch normalisation, data augmentation), covered in the later lesson on training CNNs.
+- Neural networks have their own tricks (dropout, batch normalisation, data augmentation), covered in [Training CNNs](../06-neural-networks/04-training-cnns.md).
 
 ## In the course
 
