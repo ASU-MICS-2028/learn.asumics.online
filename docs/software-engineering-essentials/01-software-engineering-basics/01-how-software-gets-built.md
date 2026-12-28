@@ -84,7 +84,7 @@ This is the stage most people picture when they hear "software". The code follow
 
 Testing asks two different questions, and it's worth keeping them apart. **Verification** asks "did we build it right?" (does it do what the requirements say?). **Validation** asks "did we build the right thing?" (does it actually help the people it's for?).
 
-The nephew's program passed his own verification: it answered "yes" for medicines in the spreadsheet. It failed validation the first day a real customer misspelt a name. Testing has its own lesson later in this course (Testing: checking you built it right, and built the right thing, in the testing, data and ethics topic).
+The nephew's program passed his own verification: it answered "yes" for medicines in the spreadsheet. It failed validation the first day a real customer misspelt a name. Testing has its own lesson later in this course: [Testing: checking you built it right, and built the right thing](../07-testing-data-and-ethics/01-testing-and-quality-assurance.md).
 
 ### Deploy: put it where people can use it
 
