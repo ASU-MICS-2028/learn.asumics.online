@@ -157,7 +157,7 @@ Every example comes with its label, and the model learns to go from features to 
 
 ### Unsupervised learning
 
-There are no labels, only features. Say you have a year of transactions for 10,000 mobile money customers but nobody has sorted them into types. An unsupervised method can group customers who use the service in similar ways: market traders who send many small amounts, people who get one big transfer from abroad each month, and so on. Nobody told it those groups exist. It also has no right answer to check itself against, which makes its results harder to judge. A later lesson covers clustering, the most common example.
+There are no labels, only features. Say you have a year of transactions for 10,000 mobile money customers but nobody has sorted them into types. An unsupervised method can group customers who use the service in similar ways: market traders who send many small amounts, people who get one big transfer from abroad each month, and so on. Nobody told it those groups exist. It also has no right answer to check itself against, which makes its results harder to judge. [Clustering and k-means](../05-unsupervised-learning/01-clustering-and-k-means.md) covers the most common example.
 
 ### Self-supervised learning
 
@@ -169,7 +169,7 @@ There are in-between cases too. If only some examples have labels, say 200 of yo
 
 Here there's no table of examples at all. A program (called an agent) takes actions, sees what happens, and gets a reward or a penalty. Over many tries it learns which actions lead to the most reward.
 
-Picture a program learning to play oware. Nobody tells it the right move in each position. It plays thousands of games, gets a reward when it wins and a penalty when it loses, and slowly works out which moves tend to lead to wins. There's no single correct answer for each move, only better and worse ones. A later lesson covers reinforcement learning.
+Picture a program learning to play oware. Nobody tells it the right move in each position. It plays thousands of games, gets a reward when it wins and a penalty when it loses, and slowly works out which moves tend to lead to wins. There's no single correct answer for each move, only better and worse ones. [Reinforcement learning](../07-beyond-cnns/03-reinforcement-learning.md) has the details.
 
 ## In the course
 

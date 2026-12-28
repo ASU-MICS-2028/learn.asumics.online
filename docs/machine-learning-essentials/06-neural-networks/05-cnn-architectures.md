@@ -114,7 +114,7 @@ The same year, Google's GoogLeNet beat VGG by running 1 × 1, 3 × 3 and 5 × 5 
 
 You'd expect a deeper network to at least match a shallower one, since the extra layers could just pass their input through unchanged. It doesn't work out that way. On a small image set called CIFAR-10, a plain 56-layer network had higher error than a 20-layer one, even on the training data. This is called **degradation**.
 
-In class we put this down to [vanishing gradients](02-backpropagation.md). The ResNet authors checked, and in their networks the gradients hadn't vanished: the deeper plain networks were just much harder to optimise.
+It's often put down to [vanishing gradients](02-backpropagation.md). The ResNet authors checked, and in their networks the gradients hadn't vanished: the deeper plain networks were just much harder to optimise.
 
 ## 2015: ResNet adds a shortcut
 

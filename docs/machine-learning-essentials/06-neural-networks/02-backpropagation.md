@@ -214,7 +214,7 @@ Now imagine ten hidden layers, each with a sigmoid. The slope for a weight near 
 
 $$0.25^{10} \approx \frac{1}{1{,}000{,}000}$$
 
-The early layers get slopes so tiny that gradient descent barely moves them, so they stay close to random while the later layers do the learning. This is the **vanishing gradient** problem, and it's a big part of why adding layers doesn't always help.
+The early layers get slopes so tiny that gradient descent barely moves them, so they stay close to random while the later layers do the learning. This is the **vanishing gradient** problem, and it's a big reason deep networks built from sigmoids were hard to train.
 
 The most common fix is a different activation. ReLU (from the previous lesson) has a slope of exactly 1 for any positive input, so the signal doesn't shrink as it goes back. Other fixes, like skip connections that give the slope a shortcut back to early layers, come up in [From LeNet to ResNet and vision transformers](05-cnn-architectures.md).
 

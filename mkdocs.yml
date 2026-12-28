@@ -91,3 +91,7 @@ nav:
       - machine-learning-essentials/07-beyond-cnns/01-recurrent-neural-networks.md
       - machine-learning-essentials/07-beyond-cnns/02-transformers-and-attention.md
       - machine-learning-essentials/07-beyond-cnns/03-reinforcement-learning.md
+    - Further topics:
+      - machine-learning-essentials/08-further-topics/index.md
+      - machine-learning-essentials/08-further-topics/01-autoencoders.md
+      - machine-learning-essentials/08-further-topics/02-machine-learning-at-the-edge.md

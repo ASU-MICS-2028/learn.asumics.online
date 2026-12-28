@@ -8,7 +8,7 @@ This course took us from probability and data preparation through classic superv
 
 ## Topics
 
-The first lessons are up. The rest follow topic by topic.
+Every topic now has its lessons. The last two pages are short pointers to topics the course only mentioned.
 
 1. [Foundations](01-foundations/index.md): what machine learning is, distributions for counts, sampling and uncertainty
 2. [Preparing data](02-preparing-data/index.md): cleaning, preprocessing and data leakage
@@ -17,4 +17,4 @@ The first lessons are up. The rest follow topic by topic.
 5. [Unsupervised learning](05-unsupervised-learning/index.md): clustering and PCA
 6. [Neural networks](06-neural-networks/index.md): from the perceptron to CNNs
 7. [Beyond CNNs](07-beyond-cnns/index.md): recurrent networks, transformers and reinforcement learning
-8. Further topics: autoencoders and machine learning at the edge
+8. [Further topics](08-further-topics/index.md): autoencoders and machine learning at the edge

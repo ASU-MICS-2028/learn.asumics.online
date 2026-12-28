@@ -167,3 +167,47 @@ def test_three_practice_questions(tmp_path):
     text = path.read_text()
     path.write_text(text.replace(QS, QS.rsplit("\n3.", 1)[0] + "\n"))
     assert any("three practice questions" in e for e in check_file(path, docs))
+
+
+POINTER = """---
+title: Autoencoders
+course: machine-learning-essentials
+topic: further-topics
+order: 1
+kind: pointer
+video: {type: presenter, youtube: null}
+sources: [notes/Lecture 8.md]
+---
+
+# Autoencoders
+
+## What it is
+
+A short explanation.
+
+## In the course
+
+Mentioned once.
+
+## Further reading
+
+Links.
+"""
+
+
+def test_pointer_page_skips_full_lesson_sections(tmp_path):
+    path, docs = lesson(tmp_path, body="")
+    path.write_text(POINTER)
+    assert check_file(path, docs) == []
+
+
+def test_pointer_page_needs_further_reading(tmp_path):
+    path, docs = lesson(tmp_path, body="")
+    path.write_text(POINTER.replace("## Further reading", "## Links"))
+    assert any("Further reading" in e for e in check_file(path, docs))
+
+
+def test_pointer_page_cannot_hide_a_full_lesson(tmp_path):
+    path, docs = lesson(tmp_path, body="")
+    path.write_text(POINTER.replace("## Further reading", "## Revision\n\n1. Q\n\n    ??? note \"Answer\"\n        A\n\n## Further reading"))
+    assert any("pointer" in e for e in check_file(path, docs))

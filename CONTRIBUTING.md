@@ -14,6 +14,8 @@ Thanks for helping. Fixes to typos and mistakes are as welcome as new lessons.
    `check.py` prints nothing when the page is fine. Open http://localhost:8000 to read it.
 4. Open a pull request. A lesson goes live when its pull request is merged.
 
+A topic the course only listed, and never taught, gets a short pointer page instead of a lesson. Add `kind: pointer` to the front matter and use three sections: `## What it is`, `## In the course` (say it was only listed) and `## Further reading` (two or three free resources).
+
 ## The rules
 
 These keep the lessons fair to our lecturers and classmates. `check.py` catches some of them; the rest are on you.

@@ -211,8 +211,8 @@ PCA keeps the directions where the data spreads most, with no idea what you want
 
 PCA was taught from slides, and no group used it in the work they've made public. No prosit or capstone repo fits PCA, or any similar method that builds new columns out of old ones. Group 4's prosit repos are empty, so their work on those problems isn't public.
 
-- Group 1 kept study notes on PCA, explained variance and its limits in their capstone repo. [Group 1's PCA note](https://github.com/ASU-MICS-2028/mle-group-1-capstone/blob/main/knowledge/principal-component-analysis.md)
-- For the loan problem, Group 1's reading-list notes, drawn from a textbook's chapter list, mention PCA as an optional step and flag that components would be hard to explain to a declined applicant. Their code doesn't use it. [Group 1's reading-list notes](https://github.com/ASU-MICS-2028/mle-group-1-prosit-2/blob/main/knowledge/books.md)
+- Group 1 kept study notes on PCA, explained variance and its limits in their capstone repo. [Group 1's capstone](https://github.com/ASU-MICS-2028/mle-group-1-capstone)
+- For the loan problem, Group 1's reading-list notes, drawn from a textbook's chapter list, mention PCA as an optional step and flag that components would be hard to explain to a declined applicant. Their code doesn't use it. [Group 1's repo](https://github.com/ASU-MICS-2028/mle-group-1-prosit-2)
 
 ## Revision
 

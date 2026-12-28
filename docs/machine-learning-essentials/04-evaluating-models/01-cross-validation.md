@@ -260,7 +260,7 @@ scikit-learn's `GridSearchCV` does steps 2 and 3 for you: it tries every setting
 
 ## Nested cross-validation, when you can't spare a test set
 
-Sometimes the data is too small to lock away 20%. **Nested cross-validation** puts one cross-validation inside another: the inner loop picks the setting, and the outer loop scores the whole recipe (\"pick the setting with five folds, then fit\") on rows the inner loop never saw. scikit-learn's nested cross-validation example, in Further reading, shows it in code.
+Sometimes the data is too small to lock away 20%. **Nested cross-validation** puts one cross-validation inside another: the inner loop picks the setting, and the outer loop scores the whole recipe ("pick the setting with five folds, then fit") on rows the inner loop never saw. scikit-learn's nested cross-validation example, in Further reading, shows it in code.
 
 ## Reading the spread across folds
 
