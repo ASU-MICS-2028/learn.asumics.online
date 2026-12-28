@@ -133,3 +133,13 @@ nav:
       - cloud-computing/08-devops-and-automation/index.md
       - cloud-computing/08-devops-and-automation/01-devops-and-ci-cd.md
       - cloud-computing/08-devops-and-automation/02-infrastructure-as-code.md
+    - Running at scale:
+      - cloud-computing/09-running-at-scale/index.md
+      - cloud-computing/09-running-at-scale/01-auto-scaling-and-load-testing.md
+      - cloud-computing/09-running-at-scale/02-monitoring-and-slos.md
+      - cloud-computing/09-running-at-scale/03-cost-and-sustainability.md
+    - Big data:
+      - cloud-computing/10-big-data/index.md
+      - cloud-computing/10-big-data/01-distributed-computing-and-amdahls-law.md
+      - cloud-computing/10-big-data/02-how-mapreduce-works.md
+      - cloud-computing/10-big-data/03-mapreduce-patterns-and-spark.md

@@ -20,7 +20,7 @@ Lessons go up topic by topic.
 6. [Cloud security](06-cloud-security/index.md): security goals, shared responsibility, access, encryption and data protection
 7. [Serverless and events](07-serverless-and-events/index.md): functions as a service, queues, topics, retries and idempotency
 8. [DevOps and automation](08-devops-and-automation/index.md): CI/CD pipelines and infrastructure as code
-9. Running at scale
-10. Big data
+9. [Running at scale](09-running-at-scale/index.md): auto scaling, load testing, monitoring, SLOs, cost and carbon
+10. [Big data](10-big-data/index.md): distributed computing, Amdahl's law, MapReduce and Spark
 11. IoT, edge and machine learning
 12. Further topics

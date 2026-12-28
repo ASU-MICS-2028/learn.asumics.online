@@ -128,7 +128,7 @@ Notice the `max(2, ...)`. Even at 3am the elastic plan keeps two servers. One wo
 
 On a real cloud, you get this from an **auto scaling group**: a set of identical servers that the cloud grows and shrinks for you. You give it a smallest number of servers, a largest number and a rule, such as "keep average CPU near 60%" or "keep each server under 80 requests a second", and it adds or removes servers to follow the rule.
 
-One caveat: the simulation pretends new servers appear instantly. Real ones take a minute or more to boot, so teams scale early before a known rush. Auto scaling and load testing (a later lesson in this course) goes into this.
+One caveat: the simulation pretends new servers appear instantly. Real ones can take several minutes to boot and start taking traffic, so teams scale early before a known rush. [Auto scaling and load testing](../09-running-at-scale/01-auto-scaling-and-load-testing.md) goes into this.
 
 ## Fault tolerance: an evening of failing servers
 
@@ -156,7 +156,7 @@ Automatic replacement kept the site up, but it couldn't fix the cause; it would 
 
 Say the results site takes a small fee by mobile money, and the payment provider starts timing out after 30 seconds. Every waiting request ties up a server, and soon the whole site is stuck. A **circuit breaker** stops calling the provider after a few failures in a row, tells users "payments are slow, try again shortly" and keeps results loading. After a minute it lets one request through to test whether the provider is back.
 
-For users on weak mobile networks, a common failure is the phone losing signal halfway through a form, which is why apps for them work offline first (the offline-first lesson in the storage topic covers this).
+For users on weak mobile networks, a common failure is the phone losing signal halfway through a form, which is why apps for them work offline first ([offline-first apps](../04-storage-and-data/02-offline-first-and-sync.md) covers this).
 
 How much downtime is acceptable, and how to measure it, is in [the nines and disaster recovery](02-availability-and-disaster-recovery.md). Keeping two copies of the *data* in step is in [CAP theorem and replication](03-cap-theorem-and-replication.md).
 
