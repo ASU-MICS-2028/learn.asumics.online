@@ -227,3 +227,4 @@ In the final project, each company made one decision that fits this lesson:
 - [Tolerant Reader](https://martinfowler.com/bliki/TolerantReader.html), Martin Fowler on reading only what you need from a service
 - [DGS federation](https://netflix.github.io/dgs/federation/), Netflix's documentation for the Shows and Reviews example
 - [Hystrix wiki](https://github.com/Netflix/Hystrix/wiki), Netflix's page on why one slow service can take down the rest
+- [Fault tolerance in a high volume, distributed system](http://techblog.netflix.com/2012/02/fault-tolerance-in-high-volume.html), the Netflix tech blog post (2012) behind Hystrix, linked from the Hystrix wiki
