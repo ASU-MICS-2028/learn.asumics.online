@@ -143,3 +143,11 @@ nav:
       - cloud-computing/10-big-data/01-distributed-computing-and-amdahls-law.md
       - cloud-computing/10-big-data/02-how-mapreduce-works.md
       - cloud-computing/10-big-data/03-mapreduce-patterns-and-spark.md
+    - IoT, edge and machine learning:
+      - cloud-computing/11-iot-edge-and-ml/index.md
+      - cloud-computing/11-iot-edge-and-ml/01-iot-pipelines-and-mqtt.md
+      - cloud-computing/11-iot-edge-and-ml/02-edge-and-fog-computing.md
+      - cloud-computing/11-iot-edge-and-ml/03-mlops.md
+    - Further topics:
+      - cloud-computing/12-further-topics/index.md
+      - cloud-computing/12-further-topics/01-multi-cloud-ai-ops-and-quantum.md

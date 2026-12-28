@@ -22,5 +22,5 @@ Lessons go up topic by topic.
 8. [DevOps and automation](08-devops-and-automation/index.md): CI/CD pipelines and infrastructure as code
 9. [Running at scale](09-running-at-scale/index.md): auto scaling, load testing, monitoring, SLOs, cost and carbon
 10. [Big data](10-big-data/index.md): distributed computing, Amdahl's law, MapReduce and Spark
-11. IoT, edge and machine learning
-12. Further topics
+11. [IoT, edge and machine learning](11-iot-edge-and-ml/index.md): IoT pipelines and MQTT, edge and fog computing, and MLOps
+12. [Further topics](12-further-topics/index.md): a short map of multi-cloud, AI-run clouds and quantum
