@@ -14,6 +14,7 @@ sources:
   - github.com/Netflix/dgs docs/index.md and docs/federation.md (netflix.github.io/dgs)
   - github.com/Netflix/eureka README (lines 5 and 6)
   - github.com/Netflix/Hystrix README (status) and wiki Home.md (lines 17, 44 to 48)
+  - netflixtechblog.com, Fault Tolerance in a High Volume, Distributed System (Ben Christensen, 29 Feb 2012), the 30 dependencies at 99.99% giving 99.7% and 2+ hours of downtime a month
   - github.com/ASU-MICS-2028/se-company-a-capstone decisions/2026-12-15-send-texts-through-the-shared-class-gateway.md (lines 14, 18, 19, 24, 28, 31)
   - github.com/ASU-MICS-2028/se-company-b-capstone docs/adr/001-modular-monolith.md (lines 7, 22)
 ---
@@ -149,7 +150,7 @@ Our reading of the example: the reviews side never writes to the shows data, and
 
 Netflix's open-source projects also show what splitting costs. Its Eureka project, a **service registry**, keeps a list where each running copy of a service records its address, so others can find it and move to another copy when one dies. The README says "It plays a critical role in Netflix mid-tier infra" (mid-tier: roughly, the services between the front door that apps call and the data). One program calling its own functions never needs a registry.
 
-Netflix also built Hystrix, a library that stops one slow service dragging down the ones that call it. Its wiki says "tens of billions of thread-isolated" calls (each run on its own small pool of workers, so a slow one can't tie up the rest) went through it every day at Netflix, and gives the reason: an app that depends on 30 services, each up 99.99% of the time, is up only 99.7%, or "2+ hours downtime/month". Hystrix is now in maintenance mode. The Cloud course explains [that sum](../../cloud-computing/02-scale-and-failure/02-availability-and-disaster-recovery.md#parts-in-a-row-multiply) and [the fix, a circuit breaker](../../cloud-computing/02-scale-and-failure/01-scalability-elasticity-fault-tolerance.md#when-the-failure-is-someone-elses-service).
+Netflix also built Hystrix, a library that stops one slow service dragging down the ones that call it. Its wiki says "tens of billions of thread-isolated" calls (each run on its own small pool of workers, so a slow one can't tie up the rest) went through it every day at Netflix, and gives the reason: an app that depends on 30 services, each up 99.99% of the time, is up only 99.7%, or "2+ hours downtime/month". Netflix's tech blog gave the same sum in 2012, in [the post that set out the approach](https://netflixtechblog.com/fault-tolerance-in-a-high-volume-distributed-system-91ab4faae74a). Hystrix is now in maintenance mode. The Cloud course explains [that sum](../../cloud-computing/02-scale-and-failure/02-availability-and-disaster-recovery.md#parts-in-a-row-multiply) and [the fix, a circuit breaker](../../cloud-computing/02-scale-and-failure/01-scalability-elasticity-fault-tolerance.md#when-the-failure-is-someone-elses-service).
 
 ## What splitting costs you on the design side
 
@@ -227,4 +228,4 @@ In the final project, each company made one decision that fits this lesson:
 - [Tolerant Reader](https://martinfowler.com/bliki/TolerantReader.html), Martin Fowler on reading only what you need from a service
 - [DGS federation](https://netflix.github.io/dgs/federation/), Netflix's documentation for the Shows and Reviews example
 - [Hystrix wiki](https://github.com/Netflix/Hystrix/wiki), Netflix's page on why one slow service can take down the rest
-- [Fault tolerance in a high volume, distributed system](http://techblog.netflix.com/2012/02/fault-tolerance-in-high-volume.html), the Netflix tech blog post (2012) behind Hystrix, linked from the Hystrix wiki
+- [Fault tolerance in a high volume, distributed system](https://netflixtechblog.com/fault-tolerance-in-a-high-volume-distributed-system-91ab4faae74a), the Netflix tech blog post (2012) that set out the approach behind Hystrix and the 30-service sum
