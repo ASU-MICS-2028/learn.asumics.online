@@ -10,8 +10,6 @@ It was taught through three problems, each built and deployed by groups on a rea
 
 ## Topics
 
-Lessons go up topic by topic.
-
 1. [Cloud foundations](01-cloud-foundations/index.md): what the cloud is, and the service and deployment models
 2. [Scale and failure](02-scale-and-failure/index.md): scalability, availability maths, disaster recovery and the CAP theorem
 3. [Containers and microservices](03-containers-and-microservices/index.md): virtual machines, Docker, Kubernetes and microservices
