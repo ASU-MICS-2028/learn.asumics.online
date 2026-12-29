@@ -14,7 +14,7 @@ It was taught through:
 1. [Leading yourself](01-leading-yourself/index.md): what leadership is for, knowing yourself, and emotional intelligence
 2. [Leading others](02-leading-others/index.md): the kinds of follower, differences and conflict in a team, and stakeholders
 3. [Ethics for hard choices](03-ethics-for-hard-choices/index.md): moral courage, two thought experiments, dirty hands, ethical and effective, African ethics, and bribes
-4. Leadership styles
+4. [Leadership styles](04-leadership-styles/index.md): transformational and transactional, situational and adaptive, servant, values-based and authentic, and Goleman's six styles
 5. Power and governance
 6. AI and leadership
 7. Further topics
