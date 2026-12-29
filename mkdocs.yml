@@ -291,3 +291,9 @@ nav:
       - cyber-security-essentials/07-software-and-web-security/02-sql-injection.md
       - cyber-security-essentials/07-software-and-web-security/03-xss-csrf-and-sessions.md
       - cyber-security-essentials/07-software-and-web-security/04-os-hardening-supply-chain-and-databases.md
+    - Incident response and governance:
+      - cyber-security-essentials/08-incident-response-and-governance/index.md
+      - cyber-security-essentials/08-incident-response-and-governance/01-handling-an-incident.md
+      - cyber-security-essentials/08-incident-response-and-governance/02-evidence-backups-and-recovery.md
+      - cyber-security-essentials/08-incident-response-and-governance/03-governance-policies-and-people.md
+      - cyber-security-essentials/08-incident-response-and-governance/04-privacy-cyber-law-and-ethics.md

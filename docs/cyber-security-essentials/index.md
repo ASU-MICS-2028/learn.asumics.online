@@ -16,4 +16,4 @@ It was taught through:
 5. [Cryptography](05-cryptography/index.md): what cryptography does, symmetric encryption and modes, public-key and hybrid encryption, hashes, MACs and signatures, certificates and TLS
 6. [Network security](06-network-security/index.md): packets, ports and scanning, tampering with messages, denial of service, firewalls, segmentation and VPNs, and a map of intrusion detection and wireless
 7. [Software and web security](07-software-and-web-security/index.md): software flaws, SQL injection, XSS, CSRF and sessions, and a map of hardening, supply chains and databases
-8. Incident response and governance
+8. [Incident response and governance](08-incident-response-and-governance/index.md): handling an incident, evidence, backups and recovery, governance and policies, privacy, cyber law and ethics
