@@ -271,3 +271,10 @@ nav:
       - cyber-security-essentials/04-identity-and-access/03-passkeys-and-phishing-resistant-login.md
       - cyber-security-essentials/04-identity-and-access/04-access-control-models.md
       - cyber-security-essentials/04-identity-and-access/05-accounts-over-time.md
+    - Cryptography:
+      - cyber-security-essentials/05-cryptography/index.md
+      - cyber-security-essentials/05-cryptography/01-what-cryptography-does.md
+      - cyber-security-essentials/05-cryptography/02-symmetric-encryption-and-modes.md
+      - cyber-security-essentials/05-cryptography/03-public-key-and-hybrid-encryption.md
+      - cyber-security-essentials/05-cryptography/04-hashes-macs-and-signatures.md
+      - cyber-security-essentials/05-cryptography/05-certificates-pki-and-tls.md
