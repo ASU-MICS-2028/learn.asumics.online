@@ -278,3 +278,10 @@ nav:
       - cyber-security-essentials/05-cryptography/03-public-key-and-hybrid-encryption.md
       - cyber-security-essentials/05-cryptography/04-hashes-macs-and-signatures.md
       - cyber-security-essentials/05-cryptography/05-certificates-pki-and-tls.md
+    - Network security:
+      - cyber-security-essentials/06-network-security/index.md
+      - cyber-security-essentials/06-network-security/01-networks-and-reconnaissance.md
+      - cyber-security-essentials/06-network-security/02-tampering-with-messages.md
+      - cyber-security-essentials/06-network-security/03-denial-of-service.md
+      - cyber-security-essentials/06-network-security/04-firewalls-segmentation-and-vpns.md
+      - cyber-security-essentials/06-network-security/05-intrusion-detection-and-wireless.md
