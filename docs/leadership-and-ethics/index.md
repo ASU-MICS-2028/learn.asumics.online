@@ -16,5 +16,5 @@ It was taught through:
 3. [Ethics for hard choices](03-ethics-for-hard-choices/index.md): moral courage, two thought experiments, dirty hands, ethical and effective, African ethics, and bribes
 4. [Leadership styles](04-leadership-styles/index.md): transformational and transactional, situational and adaptive, servant, values-based and authentic, and Goleman's six styles
 5. [Power and governance](05-power-and-governance/index.md): boards, founders and who checks the boss, and governing AI inside a company
-6. AI and leadership
+6. [AI and leadership](06-ai-and-leadership/index.md): AI at work, and responsible AI and the EU AI Act
 7. Further topics
