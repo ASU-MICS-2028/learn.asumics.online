@@ -128,7 +128,7 @@ So the Chinderi women do something none of the three candidates proposed. They c
 
 ## Where the course goes next
 
-This topic, [Leading yourself](index.md), turns next to the person who wants to lead. After it come [Leading others](../02-leading-others/index.md), [Ethics for hard choices](../03-ethics-for-hard-choices/index.md), [Leadership styles](../04-leadership-styles/index.md) (where Burns comes back), [Power and governance](../05-power-and-governance/index.md), AI and leadership and Further topics.
+This topic, [Leading yourself](index.md), turns next to the person who wants to lead. After it come [Leading others](../02-leading-others/index.md), [Ethics for hard choices](../03-ethics-for-hard-choices/index.md), [Leadership styles](../04-leadership-styles/index.md) (where Burns comes back), [Power and governance](../05-power-and-governance/index.md), [AI and leadership](../06-ai-and-leadership/index.md) and Further topics.
 
 ## In the course
 
