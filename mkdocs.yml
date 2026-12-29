@@ -246,3 +246,15 @@ nav:
       - software-engineering-essentials/07-testing-data-and-ethics/02-quality-plans-and-standards.md
       - software-engineering-essentials/07-testing-data-and-ethics/03-applied-data-programming.md
       - software-engineering-essentials/07-testing-data-and-ethics/04-ethics-in-software-engineering.md
+  - Cyber Security Essentials:
+    - cyber-security-essentials/index.md
+    - Security foundations:
+      - cyber-security-essentials/01-security-foundations/index.md
+      - cyber-security-essentials/01-security-foundations/01-what-security-protects.md
+      - cyber-security-essentials/01-security-foundations/02-security-design-principles.md
+      - cyber-security-essentials/01-security-foundations/03-attack-surface-and-defence-in-depth.md
+    - Threats and attacks:
+      - cyber-security-essentials/02-threats-and-attacks/index.md
+      - cyber-security-essentials/02-threats-and-attacks/01-who-attacks-and-why.md
+      - cyber-security-essentials/02-threats-and-attacks/02-malware.md
+      - cyber-security-essentials/02-threats-and-attacks/03-phishing-and-social-engineering.md
