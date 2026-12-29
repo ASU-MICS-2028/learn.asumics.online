@@ -13,7 +13,7 @@ It was taught through:
 2. [Threats and attacks](02-threats-and-attacks/index.md): who attacks and why, malware, phishing and social engineering
 3. [Threat modelling and risk](03-threat-modelling-and-risk/index.md): STRIDE, data flow diagrams and trust boundaries, measuring and treating risk
 4. [Identity and access](04-identity-and-access/index.md): who you are and what you may do, storing passwords, passkeys, access control models, and accounts over time
-5. Cryptography
+5. [Cryptography](05-cryptography/index.md): what cryptography does, symmetric encryption and modes, public-key and hybrid encryption, hashes, MACs and signatures, certificates and TLS
 6. Network security
 7. Software and web security
 8. Incident response and governance
