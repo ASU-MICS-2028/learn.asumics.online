@@ -133,7 +133,7 @@ So the habits in this lesson are worth practising, and nursing is the kind of jo
 
 ## Emotional intelligence and leadership style
 
-Knowing which way of leading a moment needs, and switching when it changes, depends on reading the situation, and Goleman tied his own set of leadership styles to parts of emotional intelligence in "Leadership That Gets Results" (*Harvard Business Review*, 2000). Goleman's six styles and the climate they create takes that up.
+Knowing which way of leading a moment needs, and switching when it changes, depends on reading the situation, and Goleman tied his own set of leadership styles to parts of emotional intelligence in "Leadership That Gets Results" (*Harvard Business Review*, 2000). [Goleman's six styles and the climate they create](../04-leadership-styles/04-goleman-six-styles.md) takes that up.
 
 ## In the course
 
