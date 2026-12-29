@@ -12,7 +12,7 @@ It was taught through:
 ## Topics
 
 1. [Leading yourself](01-leading-yourself/index.md): what leadership is for, knowing yourself, and emotional intelligence
-2. Leading others
+2. [Leading others](02-leading-others/index.md): the kinds of follower, differences and conflict in a team, and stakeholders
 3. Ethics for hard choices
 4. Leadership styles
 5. Power and governance
