@@ -15,7 +15,7 @@ sources:
   - RFC 4987 (SYN flooding and SYN cookies); RFC 2827 / BCP 38 (ingress filtering); caida.org/projects/spoofer (measures networks that allow spoofing)
   - docs.kernel.org ip-sysctl (tcp_synack_retries default 5, last retransmission about 31 seconds, final timeout after 63 seconds; tcp_syncookies default 1)
   - blog.cloudflare.com/unmetered-mitigation (25 Sep 2017; DDoS mitigation unmetered on every plan, Free included)
-  - Code run with uv run python3 on 29 Dec 2026 (09:09), on Joseph's Mac, no network used
+  - Code run with uv run python3 on 29 Dec 2026 (09:09), on the author's Mac, no network used
 ---
 
 # Denial of service: floods, botnets and what you can do

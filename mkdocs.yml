@@ -335,3 +335,14 @@ nav:
       - leadership-and-ethics/07-further-topics/index.md
       - leadership-and-ethics/07-further-topics/01-giving-voice-to-values-and-sustainability.md
       - leadership-and-ethics/07-further-topics/02-leading-with-technology-in-africa.md
+  - Foundations of Intelligent Computing Systems:
+    - foundations-of-intelligent-computing/index.md
+    - Learning through problems:
+      - foundations-of-intelligent-computing/01-learning-through-problems/index.md
+      - foundations-of-intelligent-computing/01-learning-through-problems/01-problem-based-learning.md
+    - What intelligent systems are:
+      - foundations-of-intelligent-computing/02-what-intelligent-systems-are/index.md
+      - foundations-of-intelligent-computing/02-what-intelligent-systems-are/01-what-an-intelligent-system-is.md
+      - foundations-of-intelligent-computing/02-what-intelligent-systems-are/02-when-a-problem-needs-one.md
+      - foundations-of-intelligent-computing/02-what-intelligent-systems-are/03-helping-people-understand-it.md
+      - foundations-of-intelligent-computing/02-what-intelligent-systems-are/04-responsible-intelligent-systems.md
