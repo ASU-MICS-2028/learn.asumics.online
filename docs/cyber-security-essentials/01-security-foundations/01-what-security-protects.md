@@ -93,7 +93,7 @@ One name often covers all three. "Forged lab report" can mean the vulnerability 
 
 **Risk** is how far an asset is threatened: how likely the harm is, and how bad it would be if it happened. In the textbook's model risk needs all three pieces. With no asset, no weakness or nobody to use it, that particular risk mostly disappears. If reports went straight from the lab to the client, a foreman in a hurry would have nothing to forge.
 
-Topic 03 measures risk properly.
+[Measuring risk](../03-threat-modelling-and-risk/03-measuring-risk.md) in topic 03 measures risk properly.
 
 ## Controls: what you do about it
 

@@ -11,7 +11,7 @@ It was taught through:
 
 1. [Security foundations](01-security-foundations/index.md): what security protects, the design principles, attack surface and defence in depth
 2. [Threats and attacks](02-threats-and-attacks/index.md): who attacks and why, malware, phishing and social engineering
-3. Threat modelling and risk
+3. [Threat modelling and risk](03-threat-modelling-and-risk/index.md): STRIDE, data flow diagrams and trust boundaries, measuring and treating risk
 4. Identity and access
 5. Cryptography
 6. Network security

@@ -258,3 +258,9 @@ nav:
       - cyber-security-essentials/02-threats-and-attacks/01-who-attacks-and-why.md
       - cyber-security-essentials/02-threats-and-attacks/02-malware.md
       - cyber-security-essentials/02-threats-and-attacks/03-phishing-and-social-engineering.md
+    - Threat modelling and risk:
+      - cyber-security-essentials/03-threat-modelling-and-risk/index.md
+      - cyber-security-essentials/03-threat-modelling-and-risk/01-threat-modelling-and-stride.md
+      - cyber-security-essentials/03-threat-modelling-and-risk/02-data-flow-diagrams-and-trust-boundaries.md
+      - cyber-security-essentials/03-threat-modelling-and-risk/03-measuring-risk.md
+      - cyber-security-essentials/03-threat-modelling-and-risk/04-treating-risk.md
