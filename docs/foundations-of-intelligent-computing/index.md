@@ -13,6 +13,6 @@ It was taught through:
 
 1. [Learning through problems](01-learning-through-problems/index.md): how problem-based learning works
 2. [What intelligent systems are](02-what-intelligent-systems-are/index.md): more than a model, when a problem needs one, helping people understand it, and designing responsibly
-3. Intelligent systems at work
-4. Building capacity
+3. [Intelligent systems at work](03-intelligent-systems-at-work/index.md): real systems in health, farming, money and language, and building for smallholder farmers
+4. [Building capacity](04-building-capacity/index.md): the skills it takes, and everything beyond talent
 5. Talks and visits

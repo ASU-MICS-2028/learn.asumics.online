@@ -346,3 +346,11 @@ nav:
       - foundations-of-intelligent-computing/02-what-intelligent-systems-are/02-when-a-problem-needs-one.md
       - foundations-of-intelligent-computing/02-what-intelligent-systems-are/03-helping-people-understand-it.md
       - foundations-of-intelligent-computing/02-what-intelligent-systems-are/04-responsible-intelligent-systems.md
+    - Intelligent systems at work:
+      - foundations-of-intelligent-computing/03-intelligent-systems-at-work/index.md
+      - foundations-of-intelligent-computing/03-intelligent-systems-at-work/01-intelligent-systems-in-africa.md
+      - foundations-of-intelligent-computing/03-intelligent-systems-at-work/02-building-for-smallholder-farmers.md
+    - Building capacity:
+      - foundations-of-intelligent-computing/04-building-capacity/index.md
+      - foundations-of-intelligent-computing/04-building-capacity/01-skills-for-building-intelligent-systems.md
+      - foundations-of-intelligent-computing/04-building-capacity/02-beyond-talent.md
