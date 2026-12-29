@@ -17,4 +17,4 @@ It was taught through:
 4. [Leadership styles](04-leadership-styles/index.md): transformational and transactional, situational and adaptive, servant, values-based and authentic, and Goleman's six styles
 5. [Power and governance](05-power-and-governance/index.md): boards, founders and who checks the boss, and governing AI inside a company
 6. [AI and leadership](06-ai-and-leadership/index.md): AI at work, and responsible AI and the EU AI Act
-7. Further topics
+7. [Further topics](07-further-topics/index.md): short pointers to Giving Voice to Values and sustainability, and leading with technology in Africa
