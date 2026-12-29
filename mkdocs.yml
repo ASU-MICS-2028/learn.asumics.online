@@ -285,3 +285,9 @@ nav:
       - cyber-security-essentials/06-network-security/03-denial-of-service.md
       - cyber-security-essentials/06-network-security/04-firewalls-segmentation-and-vpns.md
       - cyber-security-essentials/06-network-security/05-intrusion-detection-and-wireless.md
+    - Software and web security:
+      - cyber-security-essentials/07-software-and-web-security/index.md
+      - cyber-security-essentials/07-software-and-web-security/01-software-flaws.md
+      - cyber-security-essentials/07-software-and-web-security/02-sql-injection.md
+      - cyber-security-essentials/07-software-and-web-security/03-xss-csrf-and-sessions.md
+      - cyber-security-essentials/07-software-and-web-security/04-os-hardening-supply-chain-and-databases.md
