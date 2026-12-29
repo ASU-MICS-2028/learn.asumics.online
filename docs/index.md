@@ -19,6 +19,6 @@ Lessons go up one course at a time. Each course gets a link here once its first 
 - [Natural Language Processing](natural-language-processing/index.md)
 - [Software Engineering Essentials](software-engineering-essentials/index.md)
 - [Cyber Security Essentials](cyber-security-essentials/index.md)
-- Leadership and Ethics
+- [Leadership and Ethics](leadership-and-ethics/index.md)
 - Foundations of Intelligent Computing
 - Information Security and Incident Response

@@ -297,3 +297,10 @@ nav:
       - cyber-security-essentials/08-incident-response-and-governance/02-evidence-backups-and-recovery.md
       - cyber-security-essentials/08-incident-response-and-governance/03-governance-policies-and-people.md
       - cyber-security-essentials/08-incident-response-and-governance/04-privacy-cyber-law-and-ethics.md
+  - Leadership and Ethics:
+    - leadership-and-ethics/index.md
+    - Leading yourself:
+      - leadership-and-ethics/01-leading-yourself/index.md
+      - leadership-and-ethics/01-leading-yourself/01-the-leader-and-the-led.md
+      - leadership-and-ethics/01-leading-yourself/02-knowing-yourself.md
+      - leadership-and-ethics/01-leading-yourself/03-emotional-intelligence.md
