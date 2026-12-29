@@ -15,4 +15,4 @@ It was taught through:
 2. [What intelligent systems are](02-what-intelligent-systems-are/index.md): more than a model, when a problem needs one, helping people understand it, and designing responsibly
 3. [Intelligent systems at work](03-intelligent-systems-at-work/index.md): real systems in health, farming, money and language, and building for smallholder farmers
 4. [Building capacity](04-building-capacity/index.md): the skills it takes, and everything beyond talent
-5. Talks and visits
+5. [Talks and visits](05-talks-and-visits/index.md): inside a data centre, ideas from a research lab, and what changes when a startup grows up
