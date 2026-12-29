@@ -20,5 +20,5 @@ Lessons go up one course at a time. Each course gets a link here once its first 
 - [Software Engineering Essentials](software-engineering-essentials/index.md)
 - [Cyber Security Essentials](cyber-security-essentials/index.md)
 - [Leadership and Ethics](leadership-and-ethics/index.md)
-- Foundations of Intelligent Computing
+- [Foundations of Intelligent Computing](foundations-of-intelligent-computing/index.md)
 - Information Security and Incident Response

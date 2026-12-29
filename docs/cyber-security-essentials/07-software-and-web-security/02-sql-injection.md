@@ -13,7 +13,7 @@ sources:
   - top10.owasp.org/2025 (A05:2025 Injection; A01 broken access control, A04 cryptographic failures) and top10.owasp.org/2025/A05_2025-Injection (37 CWEs mapped; more than 14k CVEs for SQL injection; down from third to fifth; prefers a safe parameterised interface or ORM; stored procedures can still concatenate; table and column names can't be escaped)
   - cheatsheetseries.owasp.org SQL Injection Prevention Cheat Sheet (primary defences are parameterised queries, allow-list validation for names and sort order, manual escaping strongly discouraged; stored procedures not automatically safe, "Binding procedure arguments protects the call, not dynamic SQL constructed inside the procedure"; least privilege, no admin access for application accounts, separate accounts, views, input validation complements binding; ORM query languages can be injectable)
   - docs.python.org sqlite3 (placeholders; warning against assembling queries with string operations)
-  - Code run with uv run python3 (Python 3.14.10) on 29 Dec 2026 on Joseph's Mac, in-memory SQLite only, no network
+  - Code run with uv run python3 (Python 3.14.10) on 29 Dec 2026 on the author's Mac, in-memory SQLite only, no network
 ---
 
 # SQL injection and how parameterised queries stop it
