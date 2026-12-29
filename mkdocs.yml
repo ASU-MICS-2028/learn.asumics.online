@@ -264,3 +264,10 @@ nav:
       - cyber-security-essentials/03-threat-modelling-and-risk/02-data-flow-diagrams-and-trust-boundaries.md
       - cyber-security-essentials/03-threat-modelling-and-risk/03-measuring-risk.md
       - cyber-security-essentials/03-threat-modelling-and-risk/04-treating-risk.md
+    - Identity and access:
+      - cyber-security-essentials/04-identity-and-access/index.md
+      - cyber-security-essentials/04-identity-and-access/01-who-are-you-and-what-may-you-do.md
+      - cyber-security-essentials/04-identity-and-access/02-storing-and-attacking-passwords.md
+      - cyber-security-essentials/04-identity-and-access/03-passkeys-and-phishing-resistant-login.md
+      - cyber-security-essentials/04-identity-and-access/04-access-control-models.md
+      - cyber-security-essentials/04-identity-and-access/05-accounts-over-time.md
