@@ -18,7 +18,7 @@ Lessons go up one course at a time. Each course gets a link here once its first 
 - [Cloud Computing](cloud-computing/index.md)
 - [Natural Language Processing](natural-language-processing/index.md)
 - [Software Engineering Essentials](software-engineering-essentials/index.md)
-- Cybersecurity Essentials
+- [Cyber Security Essentials](cyber-security-essentials/index.md)
 - Leadership and Ethics
 - Foundations of Intelligent Computing
 - Information Security and Incident Response
