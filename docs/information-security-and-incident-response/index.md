@@ -17,9 +17,9 @@ Much of the ground is shared with [Cyber Security Essentials](../cyber-security-
 ## Topics
 
 1. [Managing security](01-managing-security/index.md): the management system, the team, and the plan
-2. Knowing what you have: assets, vulnerabilities, baselines and a toolkit
-3. Testing the plan: simulated incidents and drills
-4. Threat intelligence: what it is, indicators, and sharing it safely
-5. Detection: network logs, finding a beacon, alert overload, host monitoring and biometric error rates
-6. Devices and AI: field phones without central management, and asking an AI about security data
-7. Further topics: research directions in incident response
+2. [Knowing what you have](02-knowing-what-you-have/index.md): assets, vulnerabilities, baselines and a toolkit
+3. [Testing the plan](03-testing-the-plan/index.md): simulated incidents and drills
+4. [Threat intelligence](04-threat-intelligence/index.md): what it is, indicators, and sharing it safely
+5. [Detection](05-detection/index.md): network logs, finding a beacon, alert overload, host monitoring and biometric error rates
+6. [Devices and AI](06-devices-and-ai/index.md): field phones without central management, and asking an AI about security data
+7. [Further topics](07-further-topics/index.md): research directions in incident response
