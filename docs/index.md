@@ -21,4 +21,4 @@ Lessons go up one course at a time. Each course gets a link here once its first 
 - [Cyber Security Essentials](cyber-security-essentials/index.md)
 - [Leadership and Ethics](leadership-and-ethics/index.md)
 - [Foundations of Intelligent Computing](foundations-of-intelligent-computing/index.md)
-- Information Security and Incident Response
+- [Information Security Management and Incident Response](information-security-and-incident-response/index.md)

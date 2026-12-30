@@ -359,3 +359,10 @@ nav:
       - foundations-of-intelligent-computing/05-talks-and-visits/01-inside-a-data-centre.md
       - foundations-of-intelligent-computing/05-talks-and-visits/02-ideas-from-a-research-visit.md
       - foundations-of-intelligent-computing/05-talks-and-visits/03-when-a-startup-grows-up.md
+  - Information Security Management and Incident Response:
+    - information-security-and-incident-response/index.md
+    - Managing security:
+      - information-security-and-incident-response/01-managing-security/index.md
+      - information-security-and-incident-response/01-managing-security/01-what-an-isms-is.md
+      - information-security-and-incident-response/01-managing-security/02-building-a-security-team.md
+      - information-security-and-incident-response/01-managing-security/03-plans-playbooks-and-severity.md
