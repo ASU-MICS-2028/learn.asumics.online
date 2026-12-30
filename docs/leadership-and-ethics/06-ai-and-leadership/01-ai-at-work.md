@@ -154,7 +154,7 @@ The Apam story is invented, and the research comes from the public sources cited
 
 **Practice questions**
 
-1. A two-person bookkeeping firm in Breman wants AI to prepare traders' monthly sales summaries from photos of their notebooks, and send them straight to the traders. Which rung would you put each stage on, and why? Argue both sides.
+1. A two-person bookkeeping firm in Akontombra wants AI to prepare traders' monthly sales summaries from photos of their notebooks, and send them straight to the traders. Which rung would you put each stage on, and why? Argue both sides.
 
     ??? note "Answer"
         Split it. Reading the photos goes on rung 3, with every line checked against the photo. A spreadsheet works out the totals, so the AI is on rung 1 for the sums. Nothing goes to a trader until a person has checked it, so sending summaries straight out (rung 5) is refused for now. For going higher: these are routine sums, traders can query them, and it saves staff time. Against: nobody has tested this tool's limits, and a wrong total costs a trader money.

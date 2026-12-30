@@ -366,3 +366,31 @@ nav:
       - information-security-and-incident-response/01-managing-security/01-what-an-isms-is.md
       - information-security-and-incident-response/01-managing-security/02-building-a-security-team.md
       - information-security-and-incident-response/01-managing-security/03-plans-playbooks-and-severity.md
+    - Knowing what you have:
+      - information-security-and-incident-response/02-knowing-what-you-have/index.md
+      - information-security-and-incident-response/02-knowing-what-you-have/01-assets-and-vulnerabilities.md
+      - information-security-and-incident-response/02-knowing-what-you-have/02-baselines-and-logging.md
+      - information-security-and-incident-response/02-knowing-what-you-have/03-an-incident-response-toolkit.md
+    - Testing the plan:
+      - information-security-and-incident-response/03-testing-the-plan/index.md
+      - information-security-and-incident-response/03-testing-the-plan/01-testing-with-simulated-incidents.md
+      - information-security-and-incident-response/03-testing-the-plan/02-tabletop-and-functional-drills.md
+    - Threat intelligence:
+      - information-security-and-incident-response/04-threat-intelligence/index.md
+      - information-security-and-incident-response/04-threat-intelligence/01-what-threat-intelligence-is.md
+      - information-security-and-incident-response/04-threat-intelligence/02-indicators-and-the-pyramid-of-pain.md
+      - information-security-and-incident-response/04-threat-intelligence/03-sharing-intelligence-safely.md
+    - Detection:
+      - information-security-and-incident-response/05-detection/index.md
+      - information-security-and-incident-response/05-detection/01-reading-network-logs-with-zeek.md
+      - information-security-and-incident-response/05-detection/02-finding-a-beacon.md
+      - information-security-and-incident-response/05-detection/03-why-detectors-drown-analysts.md
+      - information-security-and-incident-response/05-detection/04-host-monitoring-with-wazuh.md
+      - information-security-and-incident-response/05-detection/05-biometric-error-rates.md
+    - Devices and AI:
+      - information-security-and-incident-response/06-devices-and-ai/index.md
+      - information-security-and-incident-response/06-devices-and-ai/01-mobile-devices-without-mdm.md
+      - information-security-and-incident-response/06-devices-and-ai/02-ai-assistants-in-incident-response.md
+    - Further topics:
+      - information-security-and-incident-response/07-further-topics/index.md
+      - information-security-and-incident-response/07-further-topics/01-research-directions-in-incident-response.md
